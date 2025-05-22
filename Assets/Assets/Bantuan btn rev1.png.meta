@@ -160,7 +160,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Bantuan btn rev1_0: 8798894800124352381
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

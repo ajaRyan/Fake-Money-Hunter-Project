@@ -160,7 +160,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Pengaturan btn rve1_0: 1402135202213947044
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -222,7 +222,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 7334123558332243215, guid: 00393f4a4d446d04e8309c7da3a68d53, type: 3}
+  m_Sprite: {fileID: 8798894800124352381, guid: 2fa4cc4242c5c174b94c9267154d5738, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -434,7 +434,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 6242880491022758302, guid: d58e07adba942f348a340787ca700e0c, type: 3}
+  m_Sprite: {fileID: -1506024472615006207, guid: 37f0e664eb61a4e44a4b8e4d9fb2d466, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -958,7 +958,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -8589529016911655042, guid: cc5ab2c0dd6ec974bac44e6a88a9e341, type: 3}
+  m_Sprite: {fileID: 1402135202213947044, guid: def0a82b540df8e42b9bc7f676676da2, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1091,7 +1091,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 727689231674391801, guid: a6d5b092fdc838d47ae068b60bc736f3, type: 3}
+  m_Sprite: {fileID: -4799091790211630276, guid: 4bab87db90dadf444b73934feff5d0bd, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1346,8 +1346,8 @@ Transform:
   m_GameObject: {fileID: 1522778053}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.1924, y: -0.0825, z: 10}
-  m_LocalScale: {x: 0.48604816, y: 0.5037586, z: 1}
+  m_LocalPosition: {x: -0.1646, y: -0.0269, z: 10}
+  m_LocalScale: {x: 0.55110586, y: 0.5037455, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 653857784}
@@ -1396,7 +1396,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 584123058051007780, guid: 662618f90606bb24dbffba4f9a826670, type: 3}
+  m_Sprite: {fileID: -669570988822094692, guid: fc831b419dd85ab4685cd5742d3c869c, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
