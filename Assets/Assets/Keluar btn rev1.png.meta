@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: cc5ab2c0dd6ec974bac44e6a88a9e341
+guid: 4bab87db90dadf444b73934feff5d0bd
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -8589529016911655042
-    second: Pengaturan btn_0
+      213: -4799091790211630276
+    second: Keluar btn rev1_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -126,13 +126,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Pengaturan btn_0
+      name: Keluar btn rev1_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 1932
-        height: 622
+        width: 1960
+        height: 631
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -141,8 +141,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e7f021f4edcdbc880800000000000000
-      internalID: -8589529016911655042
+      spriteID: c3b31f78173366db0800000000000000
+      internalID: -4799091790211630276
       vertices: []
       indices: 
       edges: []

@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: d58e07adba942f348a340787ca700e0c
+guid: 7c928645e5994cf448ef9bfd4808bd55
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 6242880491022758302
-    second: Mulai Button_0
+      213: -6455213666626795588
+    second: SILANG BTN rev2_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -126,13 +126,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Mulai Button_0
+      name: SILANG BTN rev2_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 1944
-        height: 626
+        x: 7
+        y: 5
+        width: 1988
+        height: 1992
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -141,8 +141,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e91b0aafaba23a650800000000000000
-      internalID: 6242880491022758302
+      spriteID: cb786731f597a66a0800000000000000
+      internalID: -6455213666626795588
       vertices: []
       indices: 
       edges: []
