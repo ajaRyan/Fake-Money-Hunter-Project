@@ -6,7 +6,7 @@ public class DragItem : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDrag
 {
     private RectTransform rectTransform;
     private CanvasGroup canvasGroup;
-    public Canvas canvas; // Ganti dari CanvasGroup ke Canvas
+    public Canvas canvas; 
 
     private void Awake()
     {

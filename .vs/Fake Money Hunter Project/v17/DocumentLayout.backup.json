@@ -7,7 +7,7 @@
       "RelativeMoniker": "D:0:0:{667904E5-A794-68B3-E249-9BA4766F79A4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\dropslot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{667904E5-A794-68B3-E249-9BA4766F79A4}|Assembly-CSharp.csproj|c:\\unity project\\fake money hunter project\\assets\\scripts\\dragitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{667904E5-A794-68B3-E249-9BA4766F79A4}|Assembly-CSharp.csproj|C:\\Unity Project\\Fake Money Hunter Project\\assets\\scripts\\dragitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{667904E5-A794-68B3-E249-9BA4766F79A4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\dragitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -36,7 +36,7 @@
               "RelativeDocumentMoniker": "Assets\\Scripts\\DropSlot.cs",
               "ToolTip": "C:\\Unity Project\\Fake Money Hunter Project\\Assets\\Scripts\\DropSlot.cs",
               "RelativeToolTip": "Assets\\Scripts\\DropSlot.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-05-22T04:40:09.432Z",
               "EditorCaption": ""
@@ -51,8 +51,7 @@
               "RelativeToolTip": "Assets\\Scripts\\DragItem.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-05-22T04:01:14.995Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-05-22T04:01:14.995Z"
             },
             {
               "$type": "Document",

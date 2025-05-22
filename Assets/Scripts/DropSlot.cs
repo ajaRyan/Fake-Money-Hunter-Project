@@ -11,7 +11,7 @@ public class DropBerangkas : MonoBehaviour, IDropHandler
     {
         GameObject dropped = eventData.pointerDrag;
 
-        if (dropped != null && dropped.CompareTag("Uang")) // pastikan ini adalah uang
+        if (dropped != null && dropped.CompareTag("RealMoney")) // pastikan ini adalah uang
         {
             berangkasImage.sprite = berangkasBerisi; // ubah jadi berisi
             dropped.SetActive(false); // sembunyikan uang setelah masuk
