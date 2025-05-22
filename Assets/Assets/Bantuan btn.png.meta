@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 574decff3d87fe7439d815a2a998b4fd
+guid: 00393f4a4d446d04e8309c7da3a68d53
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -4826691987311988304
-    second: b3_0
+      213: 7334123558332243215
+    second: Bantuan btn_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -126,13 +126,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: b3_0
+      name: Bantuan btn_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 393
-        height: 77
+        width: 1956
+        height: 630
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -141,8 +141,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 0b17b00e535240db0800000000000000
-      internalID: -4826691987311988304
+      spriteID: f0d9739b48a08c560800000000000000
+      internalID: 7334123558332243215
       vertices: []
       indices: 
       edges: []
