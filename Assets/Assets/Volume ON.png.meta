@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 4ce0eef176953b247b742f75c7cc494e
+guid: 946c52c620a9762488009f93e0778468
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 2995571820360105874
-    second: Sound btn REV1_0
+      213: 5621293196814509082
+    second: Volume ON_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -126,13 +126,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Sound btn REV1_0
+      name: Volume ON_0
       rect:
         serializedVersion: 2
         x: 0
-        y: 6
-        width: 1997
-        height: 1990
+        y: 0
+        width: 38
+        height: 38
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -141,8 +141,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 29ffbbb03b8629920800000000000000
-      internalID: 2995571820360105874
+      spriteID: a14e27e2168d20e40800000000000000
+      internalID: 5621293196814509082
       vertices: []
       indices: 
       edges: []
