@@ -827,8 +827,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -1.4546, y: -1.0606}
-  m_SizeDelta: {x: 853.8029, y: 482.7788}
+  m_AnchoredPosition: {x: 0.8236, y: 22.1074}
+  m_SizeDelta: {x: 1079.2239, y: 603.4951}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &853191382
 MonoBehaviour:
@@ -851,7 +851,7 @@ MonoBehaviour:
   m_StartCorner: 0
   m_StartAxis: 0
   m_CellSize: {x: 200, y: 100}
-  m_Spacing: {x: 40, y: 20}
+  m_Spacing: {x: 40, y: 30}
   m_Constraint: 1
   m_ConstraintCount: 3
 --- !u!1 &876245266
@@ -964,8 +964,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0.99114585, y: 1}
-  m_AnchoredPosition: {x: 3.7984, y: 0}
-  m_SizeDelta: {x: -135.9942, y: -220.6299}
+  m_AnchoredPosition: {x: 2.352295, y: -25.307373}
+  m_SizeDelta: {x: -133.1019, y: -170.0151}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &879668981
 MonoBehaviour:
@@ -1314,10 +1314,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_UiScaleMode: 0
+  m_UiScaleMode: 1
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
-  m_ReferenceResolution: {x: 800, y: 600}
+  m_ReferenceResolution: {x: 1080, y: 1920}
   m_ScreenMatchMode: 0
   m_MatchWidthOrHeight: 0
   m_PhysicalUnit: 3
