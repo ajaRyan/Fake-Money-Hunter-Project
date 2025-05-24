@@ -160,7 +160,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Tidak-btn_0: -3729361224089489887
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
