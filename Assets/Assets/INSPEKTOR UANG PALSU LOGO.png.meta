@@ -210,7 +210,10 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      INSPEKTOR UANG PALSU LOGO_0: 6665566969210243850
+      INSPEKTOR UANG PALSU LOGO_1: 7186756231436910601
+      INSPEKTOR UANG PALSU LOGO_2: 4349292456853557384
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
