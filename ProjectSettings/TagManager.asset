@@ -5,6 +5,9 @@ TagManager:
   serializedVersion: 3
   tags:
   - RealMoney
+  - Brankas
+  - KotakMerah
+  - FakeMoney
   layers:
   - Default
   - TransparentFX

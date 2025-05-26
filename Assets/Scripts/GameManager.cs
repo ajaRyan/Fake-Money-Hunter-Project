@@ -1,0 +1,78 @@
+using UnityEngine;
+using UnityEngine.UI;
+using System.Collections.Generic;
+using TMPro;
+
+public class GameManager : MonoBehaviour
+{
+    public GameObject moneyPrefab;
+    public Transform spawnParent;
+    public int totalMoney = 10;
+    public int totalFake = 3;
+
+    public float timeLeft = 60f;
+    public TMP_Text timerText;
+    public GameObject resultPanel;
+    public GameObject[] stars;
+
+    private bool gameEnded = false;
+    private int correctFake = 0;
+
+    void Start()
+    {
+        SpawnAllMoney();
+    }
+
+    void Update()
+    {
+        if (gameEnded) return;
+
+        timeLeft -= Time.deltaTime;
+        timerText.text = Mathf.CeilToInt(timeLeft).ToString();
+
+        if (timeLeft <= 0)
+            EndGame();
+    }
+
+    void EndGame()
+    {
+        gameEnded = true;
+        resultPanel.SetActive(true);
+
+        int shownStars = 0;
+        if (timeLeft > 45) shownStars = 3;
+        else if (timeLeft > 30) shownStars = 2;
+        else if (timeLeft > 10) shownStars = 1;
+
+        for (int i = 0; i < stars.Length; i++)
+            stars[i].SetActive(i < shownStars);
+    }
+
+    void SpawnAllMoney()
+    {
+        List<int> fakeIndexes = new List<int>();
+        while (fakeIndexes.Count < totalFake)
+        {
+            int rand = Random.Range(0, totalMoney);
+            if (!fakeIndexes.Contains(rand))
+                fakeIndexes.Add(rand);
+        }
+
+        float spacing = 1.5f;
+        float startX = -(totalMoney - 1) * spacing / 2f;
+
+        for (int i = 0; i < totalMoney; i++)
+        {
+            GameObject money = Instantiate(moneyPrefab, spawnParent);
+            money.transform.localPosition = new Vector3(startX + i * spacing, 0, 0);
+            MoneyItem item = money.GetComponent<MoneyItem>();
+            item.moneyTag = fakeIndexes.Contains(i) ? "FakeMoney" : "RealMoney";
+        }
+    }
+
+    public void Penalize()
+    {
+        timeLeft -= 5f;
+        if (timeLeft < 0) timeLeft = 0;
+    }
+}
