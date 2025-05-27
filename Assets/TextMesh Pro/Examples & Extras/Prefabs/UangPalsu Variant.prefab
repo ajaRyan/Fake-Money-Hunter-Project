@@ -8,6 +8,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: -988726944263608093, guid: 53075e228567edb4ab054a8dc5e462b0, type: 3}
+      propertyPath: adalahUangPalsu
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2973332865689628615, guid: 53075e228567edb4ab054a8dc5e462b0, type: 3}
+      propertyPath: adalahUangPalsu
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3805829085469391675, guid: 53075e228567edb4ab054a8dc5e462b0, type: 3}
       propertyPath: m_Sprite
       value: 
@@ -102,6 +110,18 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6727727206673921058, guid: 53075e228567edb4ab054a8dc5e462b0, type: 3}
       propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7337675982500858189, guid: 53075e228567edb4ab054a8dc5e462b0, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.x
+      value: 19.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 7337675982500858189, guid: 53075e228567edb4ab054a8dc5e462b0, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.y
+      value: 8.46
+      objectReference: {fileID: 0}
+    - target: {fileID: 7411099619499700136, guid: 53075e228567edb4ab054a8dc5e462b0, type: 3}
+      propertyPath: m_IsTrigger
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7943875633221510724, guid: 53075e228567edb4ab054a8dc5e462b0, type: 3}
