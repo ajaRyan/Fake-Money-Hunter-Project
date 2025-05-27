@@ -1,13 +1,10 @@
 fileFormatVersion: 2
-guid: 33e57368330d66c47be1b33d913d417a
+guid: f21e0c11b381d1843b8a94dccf61f5b4
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -2417946875214640784
-    second: UANG50RB Robek 4_0
-  - first:
-      213: 5703946905543977673
-    second: UANG50RB Robek 4_1
+      213: 7231240214650211176
+    second: NEW50RBASLI_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -129,13 +126,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: UANG50RB Robek 4_0
+      name: NEW50RBASLI_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 1363
-        height: 846
+        width: 1967
+        height: 845
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -144,30 +141,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 079c019b02ab17ed0800000000000000
-      internalID: -2417946875214640784
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: UANG50RB Robek 4_1
-      rect:
-        serializedVersion: 2
-        x: 1387
-        y: 0
-        width: 583
-        height: 846
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9ca23a26d7d782f40800000000000000
-      internalID: 5703946905543977673
+      spriteID: 86bceb799a68a5460800000000000000
+      internalID: 7231240214650211176
       vertices: []
       indices: 
       edges: []
