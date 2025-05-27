@@ -36,11 +36,11 @@ public class MoneyDragDrop : MonoBehaviour, IBeginDragHandler, IDragHandler, IEn
 
         if (targetTag == "KotakMerah" || targetTag == "Brankas")
         {
-            if (!correct)
-                FindFirstObjectByType<GameManager>().Penalize();
+            if (!correct)                FindFirstObjectByType<GameManager>().Penalize();
+
 
             Destroy(gameObject); // Hilangkan uang baik benar atau salah
-        }
         // Di luar target → tidak ada penalti dan uang tetap
+        }
     }
 }
