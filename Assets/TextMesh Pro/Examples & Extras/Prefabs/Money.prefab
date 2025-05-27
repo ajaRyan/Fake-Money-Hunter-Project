@@ -11,8 +11,8 @@ GameObject:
   - component: {fileID: 5269351848001750719}
   - component: {fileID: 1634221755123932123}
   - component: {fileID: 6122233913643416529}
-  - component: {fileID: 842719754056975285}
   - component: {fileID: 5599442434526522999}
+  - component: {fileID: 85064273761162055}
   m_Layer: 0
   m_Name: Money
   m_TagString: Untagged
@@ -125,7 +125,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: 0.0030386448, y: 0}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -135,20 +135,8 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 2.4625, y: 1.0575}
+  m_Size: {x: 2.4685774, y: 1.0575}
   m_EdgeRadius: 0
---- !u!114 &842719754056975285
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1588959141555365929}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2b9ffdfcb0d86924e9d47e77f5f97f84, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!114 &5599442434526522999
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -162,6 +150,18 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   moneyTag: 
+--- !u!114 &85064273761162055
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1588959141555365929}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b9ffdfcb0d86924e9d47e77f5f97f84, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &5738910632049131708
 GameObject:
   m_ObjectHideFlags: 0
@@ -178,7 +178,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &3840477196178257634
 Transform:
   m_ObjectHideFlags: 0
@@ -237,7 +237,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 4
+  m_SortingOrder: 3
   m_Sprite: {fileID: 7857196076406262358, guid: ad14e007675cf4d45b883d2955887d2e, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0

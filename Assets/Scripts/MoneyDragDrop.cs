@@ -1,4 +1,4 @@
-using UnityEngine;
+﻿using UnityEngine;
 using UnityEngine.EventSystems;
 
 public class MoneyDragDrop : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDragHandler
@@ -8,8 +8,7 @@ public class MoneyDragDrop : MonoBehaviour, IBeginDragHandler, IDragHandler, IEn
 
     private void Start()
     {
-        // Optional: cari canvas agar posisi tidak loncat
-        canvas = FindObjectOfType<Canvas>();
+        canvas = FindFirstObjectByType<Canvas>();
     }
 
     public void OnBeginDrag(PointerEventData eventData)
@@ -29,24 +28,19 @@ public class MoneyDragDrop : MonoBehaviour, IBeginDragHandler, IDragHandler, IEn
         Collider2D hit = Physics2D.OverlapPoint(transform.position);
         MoneyItem money = GetComponent<MoneyItem>();
 
-        if (hit != null && money != null)
-        {
-            string targetTag = hit.tag;
+        if (hit == null || money == null) return;
 
-            if ((money.moneyTag == "FakeMoney" && targetTag == "KotakHijau") ||
-                (money.moneyTag == "RealMoney" && targetTag == "Brankas"))
-            {
-                Destroy(gameObject); // Uang berhasil dimasukkan
-            }
-            else
-            {
-                FindObjectOfType<GameManager>().Penalize(); // Salah, kurangi waktu
-                transform.position = startPosition; // Kembalikan ke posisi awal
-            }
-        }
-        else
+        string targetTag = hit.tag;
+        bool isFake = money.moneyTag == "FakeMoney";
+        bool correct = (isFake && targetTag == "KotakMerah") || (!isFake && targetTag == "Brankas");
+
+        if (targetTag == "KotakMerah" || targetTag == "Brankas")
         {
-            transform.position = startPosition;
+            if (!correct)
+                FindFirstObjectByType<GameManager>().Penalize();
+
+            Destroy(gameObject); // Hilangkan uang baik benar atau salah
         }
+        // Di luar target → tidak ada penalti dan uang tetap
     }
 }
