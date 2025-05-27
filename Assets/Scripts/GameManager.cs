@@ -72,17 +72,28 @@ public class GameManager : MonoBehaviour
                 fakeIndexes.Add(rand);
         }
 
-        float spacing = 1.5f;
-        float startX = -(totalMoney - 1) * spacing / 2f;
+        float spacingX = 1.5f;
+        float spacingY = -1f;
+        int columnPerRow = 5;
 
         for (int i = 0; i < totalMoney; i++)
         {
             GameObject money = Instantiate(moneyPrefab, spawnParent);
-            money.transform.localPosition = new Vector3(startX + i * spacing, 0, 0);
+
+            int row = i / columnPerRow;
+            int column = i % columnPerRow;
+
+            float startX = -(columnPerRow - 1) * spacingX / 2f;
+            float x = startX + column * spacingX;
+            float y = row * spacingY;
+
+            money.transform.localPosition = new Vector3(x, y, 0);
+
             MoneyItem item = money.GetComponent<MoneyItem>();
             item.moneyTag = fakeIndexes.Contains(i) ? "FakeMoney" : "RealMoney";
         }
     }
+
 
     public void Penalize()
     {
