@@ -2,45 +2,24 @@
 
 public class DropZone : MonoBehaviour
 {
-    public enum TipeDrop { Brankas, TempatUangPalsu }
-    public TipeDrop tipeDrop;
+    public bool menerimaUangAsli;
 
-    private void OnTriggerEnter2D(Collider2D other)
+    public void CheckDrop(DraggableObject uang)
     {
-        DraggableObject uang = other.GetComponent<DraggableObject>();
-        if (uang != null)
+        if (uang != null && !uang.sudahDimasukkan)
         {
-            bool benar = (tipeDrop == TipeDrop.Brankas && !uang.adalahUangPalsu)
-                      || (tipeDrop == TipeDrop.TempatUangPalsu && uang.adalahUangPalsu);
+            uang.sudahDimasukkan = true;
 
-            GameManager.Instance.OnUangDimasukkan(benar);
-            Destroy(other.gameObject); // Hapus uang yang sudah dimasukkan
+            if (uang.isAsli == menerimaUangAsli)
+            {
+                GameManager.Instance.TambahUang(uang.isAsli);
+            }
+            else
+            {
+                GameManager.Instance.KurangiWaktu(5f);
+            }
+
+            Destroy(uang.gameObject); // Hilangkan uang dari scene
         }
     }
 }
-
-//using UnityEngine;
-
-//public class DropZone : MonoBehaviour
-//{
-//    public bool untukUangPalsu;
-
-//    private void OnTriggerEnter2D(Collider2D other)
-//    {
-//        DraggableObject uang = other.GetComponent<DraggableObject>();
-//        if (uang == null) return;
-
-//        GameManager gameManager = GameManager.Instance;
-
-//        if (uang.adalahUangPalsu == untukUangPalsu)
-//        {
-//            gameManager.UangBenar(other.gameObject);
-//        }
-//        else
-//        {
-//            gameManager.UangSalah(other.gameObject);
-//        }
-//    }
-//}
-
-

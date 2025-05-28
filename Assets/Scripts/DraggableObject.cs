@@ -1,209 +1,105 @@
-// DraggableObject.cs true
 using UnityEngine;
 using UnityEngine.InputSystem;
 
+[RequireComponent(typeof(Rigidbody2D), typeof(Collider2D))]
 public class DraggableObject : MonoBehaviour
 {
-    private bool dragging = false;
+    public bool isAsli;
+    [HideInInspector] public bool sudahDimasukkan = false;
+
+    private Rigidbody2D rb;
+    private bool isDragging = false;
     private Vector3 offset;
 
-    public bool adalahUangPalsu; // atur di inspector prefab
+    void Awake()
+    {
+        rb = GetComponent<Rigidbody2D>();
+    }
 
     void Update()
     {
-        // Input untuk mouse (Editor)
+        if (sudahDimasukkan) return;
+
+        // ==== MOUSE ====
         if (Mouse.current != null)
         {
+            Vector3 mousePos = Camera.main.ScreenToWorldPoint(Mouse.current.position.ReadValue());
+            mousePos.z = 0;
+
             if (Mouse.current.leftButton.wasPressedThisFrame)
             {
-                Vector3 worldPos = Camera.main.ScreenToWorldPoint(Mouse.current.position.ReadValue());
-                worldPos.z = 0f;
-                RaycastHit2D hit = Physics2D.Raycast(worldPos, Vector2.zero);
+                RaycastHit2D hit = Physics2D.Raycast(mousePos, Vector2.zero);
                 if (hit.collider != null && hit.collider.gameObject == gameObject)
                 {
-                    offset = transform.position - worldPos;
-                    dragging = true;
+                    isDragging = true;
+                    offset = transform.position - mousePos;
+                    rb.gravityScale = 0;
+                    rb.linearVelocity = Vector2.zero;
                 }
             }
-            else if (Mouse.current.leftButton.isPressed && dragging)
-            {
-                Vector3 worldPos = Camera.main.ScreenToWorldPoint(Mouse.current.position.ReadValue());
-                worldPos.z = 0f;
-                transform.position = worldPos + offset;
-            }
-            else if (Mouse.current.leftButton.wasReleasedThisFrame)
-            {
-                if (dragging)
-                    CekDrop();
 
-                dragging = false;
+            if (Mouse.current.leftButton.isPressed && isDragging)
+            {
+                transform.position = mousePos + offset;
+            }
+
+            if (Mouse.current.leftButton.wasReleasedThisFrame && isDragging)
+            {
+                Drop();
             }
         }
 
-        // Input untuk touch (Android)
+        // ==== TOUCH ====
         if (Touchscreen.current != null)
         {
             var touch = Touchscreen.current.primaryTouch;
+            Vector2 screenPos = touch.position.ReadValue();
+            Vector3 worldPos = Camera.main.ScreenToWorldPoint(new Vector3(screenPos.x, screenPos.y, Camera.main.nearClipPlane));
+            worldPos.z = 0f;
 
             if (touch.press.wasPressedThisFrame)
             {
-                Vector2 screenPos = touch.position.ReadValue();
-                Vector3 worldPos = Camera.main.ScreenToWorldPoint(new Vector3(screenPos.x, screenPos.y, Camera.main.nearClipPlane));
-                worldPos.z = 0f;
                 RaycastHit2D hit = Physics2D.Raycast(worldPos, Vector2.zero);
                 if (hit.collider != null && hit.collider.gameObject == gameObject)
                 {
+                    isDragging = true;
                     offset = transform.position - worldPos;
-                    dragging = true;
+                    rb.gravityScale = 0;
+                    rb.linearVelocity = Vector2.zero;
                 }
             }
-            else if (touch.press.isPressed && dragging)
+
+            if (touch.press.isPressed && isDragging)
             {
-                Vector2 screenPos = touch.position.ReadValue();
-                Vector3 worldPos = Camera.main.ScreenToWorldPoint(new Vector3(screenPos.x, screenPos.y, Camera.main.nearClipPlane));
-                worldPos.z = 0f;
                 transform.position = worldPos + offset;
             }
-            else if (touch.press.wasReleasedThisFrame)
-            {
-                if (dragging)
-                    CekDrop();
 
-                dragging = false;
+            if (touch.press.wasReleasedThisFrame && isDragging)
+            {
+                Drop();
             }
         }
     }
 
-    void CekDrop()
+    void Drop()
     {
-        Collider2D hit = Physics2D.OverlapPoint(transform.position);
-        if (hit != null)
+        isDragging = false;
+        rb.gravityScale = 1;
+
+        Collider2D[] colliders = Physics2D.OverlapCircleAll(transform.position, 0.2f);
+        foreach (Collider2D col in colliders)
         {
-            if (adalahUangPalsu && hit.CompareTag("DropPalsu"))
+            DropZone zone = col.GetComponent<DropZone>();
+            if (zone != null)
             {
-                GameManager.Instance.UangBenar();
-                Destroy(gameObject);
-            }
-            else if (!adalahUangPalsu && hit.CompareTag("DropBrankas"))
-            {
-                GameManager.Instance.UangBenar();
-                Destroy(gameObject);
-            }
-            else
-            {
-                GameManager.Instance.UangSalah();
-                Destroy(gameObject);
+                zone.CheckDrop(this);
+                break;
             }
         }
-        else
-        {
-            GameManager.Instance.UangSalah();
-            Destroy(gameObject);
-        }
+    }
+
+    public bool IsDragging()
+    {
+        return isDragging;
     }
 }
-
-//using UnityEngine;
-
-//public class DraggableObject : MonoBehaviour
-//{
-//    private bool dragging = false;
-//    private Vector3 offset;
-
-//    public bool adalahUangPalsu; // Atur di Inspector
-
-//    void Update()
-//    {
-//        if (Input.GetMouseButtonDown(0))
-//        {
-//            Vector3 worldPos = Camera.main.ScreenToWorldPoint(Input.mousePosition);
-//            worldPos.z = 0f;
-
-//            Collider2D hit = Physics2D.OverlapPoint(worldPos);
-//            if (hit != null && hit.gameObject == gameObject)
-//            {
-//                offset = transform.position - worldPos;
-//                dragging = true;
-//            }
-//        }
-//        else if (Input.GetMouseButton(0) && dragging)
-//        {
-//            Vector3 worldPos = Camera.main.ScreenToWorldPoint(Input.mousePosition);
-//            worldPos.z = 0f;
-//            transform.position = worldPos + offset;
-//        }
-//        else if (Input.GetMouseButtonUp(0) && dragging)
-//        {
-//            dragging = false;
-//            CekDrop();
-//        }
-//    }
-
-//    void CekDrop()
-//    {
-//        Collider2D drop = Physics2D.OverlapPoint(transform.position);
-//        if (drop != null)
-//        {
-//            if (adalahUangPalsu && drop.CompareTag("DropPalsu"))
-//            {
-//                GameManager.Instance.UangBenar(this.gameObject);
-//            }
-//            else if (!adalahUangPalsu && drop.CompareTag("DropBrankas"))
-//            {
-//                GameManager.Instance.UangBenar(this.gameObject);
-//            }
-//            else
-//            {
-//                GameManager.Instance.UangSalah();
-//            }
-//        }
-//        else
-//        {
-//            GameManager.Instance.UangSalah();
-//        }
-//    }
-//}
-
-//using UnityEngine;
-
-//public class DraggableObject : MonoBehaviour
-//{
-//    private bool dragging = false;
-//    private Vector3 offset;
-//    private Camera cam;
-
-//    public bool adalahUangPalsu;
-
-//    void Start()
-//    {
-//        cam = Camera.main;
-//    }
-
-//    void Update()
-//    {
-//#if UNITY_EDITOR
-//        if (Input.GetMouseButtonDown(0))
-//        {
-//            Vector3 worldPos = cam.ScreenToWorldPoint(Input.mousePosition);
-//            worldPos.z = 0;
-//            RaycastHit2D hit = Physics2D.Raycast(worldPos, Vector2.zero);
-//            if (hit.collider != null && hit.collider.gameObject == gameObject)
-//            {
-//                offset = transform.position - worldPos;
-//                dragging = true;
-//            }
-//        }
-//        else if (Input.GetMouseButton(0) && dragging)
-//        {
-//            Vector3 worldPos = cam.ScreenToWorldPoint(Input.mousePosition);
-//            worldPos.z = 0;
-//            transform.position = worldPos + offset;
-//        }
-//        else if (Input.GetMouseButtonUp(0))
-//        {
-//            dragging = false;
-//        }
-//#endif
-//    }
-//}
-
