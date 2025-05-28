@@ -309,7 +309,7 @@ Transform:
   m_GameObject: {fileID: 630183516}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1.7194, y: -2.5781, z: 0}
+  m_LocalPosition: {x: 2.91, y: -2.44, z: 0}
   m_LocalScale: {x: 1.08, y: 0.9858, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -663,7 +663,7 @@ Transform:
   m_GameObject: {fileID: 981238244}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: -0.1, y: 1.27, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -751,8 +751,8 @@ Transform:
   m_GameObject: {fileID: 1086860593}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -5.63, y: -0.98, z: 0}
-  m_LocalScale: {x: 0.9192, y: 0.9538, z: 1}
+  m_LocalPosition: {x: -6.84, y: -2.73, z: 0}
+  m_LocalScale: {x: 0.5, y: 0.5, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -1401,7 +1401,7 @@ Transform:
   m_GameObject: {fileID: 1362583243}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 6.48, y: -2.24, z: 0}
+  m_LocalPosition: {x: 6.335, y: -2.232, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1454,6 +1454,7 @@ PolygonCollider2D:
   m_Points:
     m_Paths:
     - - {x: -0.09038067, y: 0.45000005}
+      - {x: -0.44710922, y: 0.4458543}
       - {x: -1.02, y: 0.45}
       - {x: -1.03, y: 0.32999998}
       - {x: -1.0384688, y: -0.048176527}
@@ -1491,6 +1492,7 @@ PolygonCollider2D:
       - {x: -0.754828, y: -0.1751256}
       - {x: -0.68758917, y: 0.14236641}
       - {x: -0.8958492, y: 0.017001867}
+      - {x: -0.75654507, y: 0.26295066}
       - {x: -0.6864629, y: 0.2861042}
       - {x: -0.4469905, y: 0.1592319}
       - {x: -0.43097687, y: 0.025070548}
@@ -1723,13 +1725,17 @@ MonoBehaviour:
   spawnParent: {fileID: 981238245}
   totalMoney: 10
   totalFake: 3
-  timeLeft: 60
+  timeLeft: 6000
   timerText: {fileID: 1234628137}
   resultPanel: {fileID: 1184263775}
   stars:
   - {fileID: 2108551991}
   - {fileID: 1648314460}
   - {fileID: 1756022516}
+  spacingX: 3
+  spacingY: -1.5
+  columnPerRow: 5
+  startYOffset: 0
 --- !u!4 &1732243680
 Transform:
   m_ObjectHideFlags: 0

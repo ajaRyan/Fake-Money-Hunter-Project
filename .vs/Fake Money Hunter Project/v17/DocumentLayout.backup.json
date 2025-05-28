@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Unity Project\\Fake Money Hunter Project\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{667904E5-A794-68B3-E249-9BA4766F79A4}|Assembly-CSharp.csproj|C:\\Unity Project\\Fake Money Hunter Project\\assets\\scripts\\moneyitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{667904E5-A794-68B3-E249-9BA4766F79A4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\moneyitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{667904E5-A794-68B3-E249-9BA4766F79A4}|Assembly-CSharp.csproj|C:\\Unity Project\\Fake Money Hunter Project\\assets\\scripts\\moneydragdrop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{667904E5-A794-68B3-E249-9BA4766F79A4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\moneydragdrop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -13,10 +17,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{667904E5-A794-68B3-E249-9BA4766F79A4}|Assembly-CSharp.csproj|C:\\Unity Project\\Fake Money Hunter Project\\assets\\scripts\\uvscanner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{667904E5-A794-68B3-E249-9BA4766F79A4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\uvscanner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{667904E5-A794-68B3-E249-9BA4766F79A4}|Assembly-CSharp.csproj|C:\\Unity Project\\Fake Money Hunter Project\\assets\\scripts\\moneyitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{667904E5-A794-68B3-E249-9BA4766F79A4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\moneyitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,7 +26,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Bookmark",
@@ -34,53 +34,55 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "MoneyDragDrop.cs",
               "DocumentMoniker": "C:\\Unity Project\\Fake Money Hunter Project\\Assets\\Scripts\\MoneyDragDrop.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\MoneyDragDrop.cs",
               "ToolTip": "C:\\Unity Project\\Fake Money Hunter Project\\Assets\\Scripts\\MoneyDragDrop.cs",
               "RelativeToolTip": "Assets\\Scripts\\MoneyDragDrop.cs",
-              "ViewState": "AgIAABQAAAAAAAAAAAAiwCgAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAABUAAAAAAAAAAAAUwCIAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-05-27T02:25:44.91Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "GameManager.cs",
               "DocumentMoniker": "C:\\Unity Project\\Fake Money Hunter Project\\Assets\\Scripts\\GameManager.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\GameManager.cs",
               "ToolTip": "C:\\Unity Project\\Fake Money Hunter Project\\Assets\\Scripts\\GameManager.cs",
               "RelativeToolTip": "Assets\\Scripts\\GameManager.cs",
-              "ViewState": "AgIAAC4AAAAAAAAAAADwvy8AAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAqwE8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-05-26T16:26:39.493Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "UVScanner.cs",
               "DocumentMoniker": "C:\\Unity Project\\Fake Money Hunter Project\\Assets\\Scripts\\UVScanner.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\UVScanner.cs",
-              "ToolTip": "C:\\Unity Project\\Fake Money Hunter Project\\Assets\\Scripts\\UVScanner.cs",
-              "RelativeToolTip": "Assets\\Scripts\\UVScanner.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "ToolTip": "C:\\Unity Project\\Fake Money Hunter Project\\Assets\\Scripts\\UVScanner.cs*",
+              "RelativeToolTip": "Assets\\Scripts\\UVScanner.cs*",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwCcAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-05-26T16:13:42.447Z"
+              "WhenOpened": "2025-05-26T16:13:42.447Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
               "Title": "MoneyItem.cs",
               "DocumentMoniker": "C:\\Unity Project\\Fake Money Hunter Project\\Assets\\Scripts\\MoneyItem.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\MoneyItem.cs",
               "ToolTip": "C:\\Unity Project\\Fake Money Hunter Project\\Assets\\Scripts\\MoneyItem.cs",
               "RelativeToolTip": "Assets\\Scripts\\MoneyItem.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA6AAAAAAAAAA==",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAUwCMAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-05-26T16:06:21.967Z"
+              "WhenOpened": "2025-05-26T16:06:21.967Z",
+              "EditorCaption": ""
             }
           ]
         }

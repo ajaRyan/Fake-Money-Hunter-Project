@@ -3,6 +3,7 @@ using UnityEngine.UI;
 using System.Collections.Generic;
 using TMPro;
 
+
 public class GameManager : MonoBehaviour
 {
     public GameObject moneyPrefab;
@@ -14,6 +15,11 @@ public class GameManager : MonoBehaviour
     public TMP_Text timerText;
     public GameObject resultPanel;
     public GameObject[] stars;
+
+    public float spacingX = 10f;
+    public float spacingY = -10f;
+    public int columnPerRow = 5;
+    public float startYOffset = 20f;
 
     private bool gameEnded = false;
     private int correctFake = 0;
@@ -72,10 +78,7 @@ public class GameManager : MonoBehaviour
                 fakeIndexes.Add(rand);
         }
 
-        float spacingX = 1.5f;
-        float spacingY = -1f;
-        int columnPerRow = 5;
-
+        
         for (int i = 0; i < totalMoney; i++)
         {
             GameObject money = Instantiate(moneyPrefab, spawnParent);
@@ -85,7 +88,7 @@ public class GameManager : MonoBehaviour
 
             float startX = -(columnPerRow - 1) * spacingX / 2f;
             float x = startX + column * spacingX;
-            float y = row * spacingY;
+            float y = row * spacingY + startYOffset;
 
             money.transform.localPosition = new Vector3(x, y, 0);
 

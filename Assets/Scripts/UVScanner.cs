@@ -5,13 +5,36 @@ public class UVScanner : MonoBehaviour
     private void Start()
     {
         var sr = GetComponent<SpriteRenderer>();
-        sr.color = new Color(sr.color.r, sr.color.g, sr.color.b, 0.5f);
+        var color = sr.color;
+        color.a = 0.5f;
+        sr.color = color;
     }
 
-    void OnTriggerStay2D(Collider2D other)
+    private void OnTriggerStay2D(Collider2D other)
     {
-        var money = other.GetComponent<MoneyItem>();
-        if (money != null)
-            money.SetScanned(true);
+        if (other.gameObject.name == "bercak")
+        {
+            var renderer = other.GetComponent<SpriteRenderer>();
+            if (renderer != null)
+            {
+                var color = renderer.color;
+                color.a = 1f; // tampilkan penuh
+                renderer.color = color;
+            }
+        }
+    }
+
+    private void OnTriggerExit2D(Collider2D other)
+    {
+        if (other.gameObject.name == "bercak")
+        {
+            var renderer = other.GetComponent<SpriteRenderer>();
+            if (renderer != null)
+            {
+                var color = renderer.color;
+                color.a = 0f; // sembunyikan saat keluar
+                renderer.color = color;
+            }
+        }
     }
 }
