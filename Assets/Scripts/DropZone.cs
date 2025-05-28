@@ -1,17 +1,46 @@
-using UnityEngine;
-using UnityEngine.EventSystems;
+﻿using UnityEngine;
 
 public class DropZone : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
+    public enum TipeDrop { Brankas, TempatUangPalsu }
+    public TipeDrop tipeDrop;
 
-    // Update is called once per frame
-    void Update()
+    private void OnTriggerEnter2D(Collider2D other)
     {
-        
+        DraggableObject uang = other.GetComponent<DraggableObject>();
+        if (uang != null)
+        {
+            bool benar = (tipeDrop == TipeDrop.Brankas && !uang.adalahUangPalsu)
+                      || (tipeDrop == TipeDrop.TempatUangPalsu && uang.adalahUangPalsu);
+
+            GameManager.Instance.OnUangDimasukkan(benar);
+            Destroy(other.gameObject); // Hapus uang yang sudah dimasukkan
+        }
     }
 }
+
+//using UnityEngine;
+
+//public class DropZone : MonoBehaviour
+//{
+//    public bool untukUangPalsu;
+
+//    private void OnTriggerEnter2D(Collider2D other)
+//    {
+//        DraggableObject uang = other.GetComponent<DraggableObject>();
+//        if (uang == null) return;
+
+//        GameManager gameManager = GameManager.Instance;
+
+//        if (uang.adalahUangPalsu == untukUangPalsu)
+//        {
+//            gameManager.UangBenar(other.gameObject);
+//        }
+//        else
+//        {
+//            gameManager.UangSalah(other.gameObject);
+//        }
+//    }
+//}
+
+
