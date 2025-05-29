@@ -148,11 +148,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 86112079508d21e4e87f5faadc656e48, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  waktuGame: 90
-  timerText: {fileID: 1022079804}
-  panelSelesai: {fileID: 116827026}
-  panelGameOver: {fileID: 210650935}
-  bintangObjects: []
+  timeRemaining: 90
+  timeText: {fileID: 1022079804}
+  targetUangAsli: 6
+  targetUangPalsu: 4
+  panelMenang: {fileID: 116827026}
+  panelKalah: {fileID: 210650935}
 --- !u!4 &38781683
 Transform:
   m_ObjectHideFlags: 0
@@ -200,7 +201,7 @@ MonoBehaviour:
   uangAsliPrefabs:
   - {fileID: 6727727206673921058, guid: 53075e228567edb4ab054a8dc5e462b0, type: 3}
   uangPalsuPrefabs:
-  - {fileID: 3960976541026892209, guid: 2d84b63725a31f04b93c031ed5e8940c, type: 3}
+  - {fileID: 6727727206673921058, guid: d5909fd6de2416242be4cc3ca9dc7ac3, type: 3}
   jumlahUangAsli: 3
   jumlahUangPalsu: 2
   jumlahKolom: 5
@@ -892,7 +893,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e11d7b196e567fd4ab29f9f40c71e098, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  tipeDrop: 0
+  menerimaUangAsli: 0
 --- !u!1 &394549496
 GameObject:
   m_ObjectHideFlags: 0
@@ -1700,7 +1701,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e11d7b196e567fd4ab29f9f40c71e098, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  tipeDrop: 0
+  menerimaUangAsli: 1
 --- !u!1 &1238985228
 GameObject:
   m_ObjectHideFlags: 0
@@ -1869,7 +1870,7 @@ MonoBehaviour:
   uangAsliPrefabs:
   - {fileID: 6727727206673921058, guid: 53075e228567edb4ab054a8dc5e462b0, type: 3}
   uangPalsuPrefabs:
-  - {fileID: 3960976541026892209, guid: 2d84b63725a31f04b93c031ed5e8940c, type: 3}
+  - {fileID: 6727727206673921058, guid: d5909fd6de2416242be4cc3ca9dc7ac3, type: 3}
   jumlahUangAsli: 3
   jumlahUangPalsu: 2
   jumlahKolom: 5
@@ -1992,7 +1993,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   FGUang: {fileID: 4332311379500035506, guid: 53075e228567edb4ab054a8dc5e462b0, type: 3}
-  BGUang: {fileID: 6321630201191915553, guid: 2d84b63725a31f04b93c031ed5e8940c, type: 3}
+  BGUang: {fileID: 4332311379500035506, guid: d5909fd6de2416242be4cc3ca9dc7ac3, type: 3}
 --- !u!331 &1813296590
 SpriteMask:
   m_ObjectHideFlags: 0

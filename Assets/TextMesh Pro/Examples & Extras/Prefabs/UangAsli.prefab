@@ -16,7 +16,7 @@ GameObject:
   - component: {fileID: 8672700071043405771}
   m_Layer: 0
   m_Name: UangAsli
-  m_TagString: Uang
+  m_TagString: UangAsli
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
