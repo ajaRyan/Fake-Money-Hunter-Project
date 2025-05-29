@@ -1724,8 +1724,8 @@ MonoBehaviour:
   moneyPrefab: {fileID: 1588959141555365929, guid: 542fb62a19ff02f43ae36a86c63ff150, type: 3}
   spawnParent: {fileID: 981238245}
   totalMoney: 10
-  totalFake: 3
-  timeLeft: 6000
+  totalFake: 5
+  timeLeft: 60
   timerText: {fileID: 1234628137}
   resultPanel: {fileID: 1184263775}
   stars:

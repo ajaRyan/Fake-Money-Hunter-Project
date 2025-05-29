@@ -160,7 +160,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      FG MEJA_0: 972103466161122628
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

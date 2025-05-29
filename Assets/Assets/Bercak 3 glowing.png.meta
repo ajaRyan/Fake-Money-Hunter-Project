@@ -160,7 +160,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Bercak 3 glowing_0: 7857196076406262358
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
