@@ -3,16 +3,16 @@
   "WorkspaceRootPath": "C:\\Project-Game\\Fake-Money-Hunter-Project\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{C890BF23-2AE3-3540-0047-C763109D487F}|Assembly-CSharp.csproj|C:\\Project-Game\\Fake-Money-Hunter-Project\\assets\\scripts\\draggableobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{C890BF23-2AE3-3540-0047-C763109D487F}|Assembly-CSharp.csproj|C:\\Project-Game\\Fake-Money-Hunter-Project\\assets\\scripts\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C890BF23-2AE3-3540-0047-C763109D487F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C890BF23-2AE3-3540-0047-C763109D487F}|Assembly-CSharp.csproj|c:\\project-game\\fake-money-hunter-project\\assets\\scripts\\draggableobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C890BF23-2AE3-3540-0047-C763109D487F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\draggableobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C890BF23-2AE3-3540-0047-C763109D487F}|Assembly-CSharp.csproj|C:\\Project-Game\\Fake-Money-Hunter-Project\\Assets\\Scripts\\DropZone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C890BF23-2AE3-3540-0047-C763109D487F}|Assembly-CSharp.csproj|solutionrelative:Assets\\Scripts\\DropZone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C890BF23-2AE3-3540-0047-C763109D487F}|Assembly-CSharp.csproj|c:\\project-game\\fake-money-hunter-project\\assets\\scripts\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C890BF23-2AE3-3540-0047-C763109D487F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C890BF23-2AE3-3540-0047-C763109D487F}|Assembly-CSharp.csproj|C:\\Project-Game\\Fake-Money-Hunter-Project\\assets\\scripts\\dragmagnifier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -46,21 +46,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 4,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "GameManager.cs",
-              "DocumentMoniker": "C:\\Project-Game\\Fake-Money-Hunter-Project\\Assets\\Scripts\\GameManager.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\GameManager.cs",
-              "ToolTip": "C:\\Project-Game\\Fake-Money-Hunter-Project\\Assets\\Scripts\\GameManager.cs",
-              "RelativeToolTip": "Assets\\Scripts\\GameManager.cs",
-              "ViewState": "AgIAAC4AAAAAAAAAAAAIwDYAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-05-28T12:45:27.113Z",
-              "EditorCaption": ""
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
@@ -79,26 +66,39 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
+              "Title": "GameManager.cs",
+              "DocumentMoniker": "C:\\Project-Game\\Fake-Money-Hunter-Project\\Assets\\Scripts\\GameManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\GameManager.cs",
+              "ToolTip": "C:\\Project-Game\\Fake-Money-Hunter-Project\\Assets\\Scripts\\GameManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\GameManager.cs",
+              "ViewState": "AgIAAKQAAAAAAAAAAAAqwLgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-28T12:45:27.113Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "DropZone.cs",
               "DocumentMoniker": "C:\\Project-Game\\Fake-Money-Hunter-Project\\Assets\\Scripts\\DropZone.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\DropZone.cs",
               "ToolTip": "C:\\Project-Game\\Fake-Money-Hunter-Project\\Assets\\Scripts\\DropZone.cs",
               "RelativeToolTip": "Assets\\Scripts\\DropZone.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAANAAAAAAAAAA==",
+              "ViewState": "AgIAABUAAAAAAAAAAAAqwCAAAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-05-27T15:12:53.212Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "DraggableObject.cs",
               "DocumentMoniker": "C:\\Project-Game\\Fake-Money-Hunter-Project\\Assets\\Scripts\\DraggableObject.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\DraggableObject.cs",
               "ToolTip": "C:\\Project-Game\\Fake-Money-Hunter-Project\\Assets\\Scripts\\DraggableObject.cs",
               "RelativeToolTip": "Assets\\Scripts\\DraggableObject.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAL8AAAAAAAAAAAAuwNIAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-05-27T13:55:03.11Z",
               "EditorCaption": ""
@@ -125,8 +125,7 @@
               "RelativeToolTip": "Assets\\Scripts\\DragMagnifier.cs",
               "ViewState": "AgIAABsAAAAAAAAAAAAIwD4AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-05-27T02:23:51.056Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-05-27T02:23:51.056Z"
             },
             {
               "$type": "Document",
