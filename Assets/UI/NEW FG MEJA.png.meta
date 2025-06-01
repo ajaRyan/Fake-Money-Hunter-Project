@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 4757768cb8bed1a418bb47ba28788d99
+guid: e425136ddeb8f194bbb1cdd37960c17d
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 8838656460865958525
-    second: FG_0
+      213: 389128584015548716
+    second: NEW FG MEJA_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -126,7 +126,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: FG_0
+      name: NEW FG MEJA_0
       rect:
         serializedVersion: 2
         x: 0
@@ -141,8 +141,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d7270a1d83739aa70800000000000000
-      internalID: 8838656460865958525
+      spriteID: c21923ea266766500800000000000000
+      internalID: 389128584015548716
       vertices: []
       indices: 
       edges: []
@@ -160,8 +160,7 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable:
-      FG_0: 8838656460865958525
+    nameFileIdTable: {}
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
