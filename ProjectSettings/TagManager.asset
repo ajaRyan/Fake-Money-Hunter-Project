@@ -10,6 +10,8 @@ TagManager:
   - TempatUangPalsu
   - DropBrankas
   - DropPalsu
+  - UangAsli
+  - UangPalsu
   layers:
   - Default
   - TransparentFX
