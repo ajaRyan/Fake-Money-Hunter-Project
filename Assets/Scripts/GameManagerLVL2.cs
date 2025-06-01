@@ -83,9 +83,9 @@ using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
 
-public class GameManager : MonoBehaviour
+public class GameManagerLVL2 : MonoBehaviour
 {
-    public static GameManager Instance;
+    public static GameManagerLVL2 Instance;
 
     public float timeRemaining = 60f;
     public TMP_Text timeText;

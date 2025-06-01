@@ -38,12 +38,12 @@ public class DropZone : MonoBehaviour
 
             if (uang.isAsli == menerimaUangAsli)
             {
-                GameManager.Instance.TambahUang(uang.isAsli);
+                GameManagerLVL2.Instance.TambahUang(uang.isAsli);
             }
             else
             {
-                GameManager.Instance.TambahKesalahan();
-                GameManager.Instance.KurangiWaktu(5f);
+                GameManagerLVL2.Instance.TambahKesalahan();
+                GameManagerLVL2.Instance.KurangiWaktu(5f);
             }
 
             Destroy(uang.gameObject); // Hilangkan uang dari scene
