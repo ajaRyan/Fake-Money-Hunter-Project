@@ -3,11 +3,15 @@
   "WorkspaceRootPath": "C:\\Project-Game\\Fake-Money-Hunter-Project\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{C890BF23-2AE3-3540-0047-C763109D487F}|Assembly-CSharp.csproj|C:\\Project-Game\\Fake-Money-Hunter-Project\\Assets\\Scripts\\MoneyItem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C890BF23-2AE3-3540-0047-C763109D487F}|Assembly-CSharp.csproj|solutionrelative:Assets\\Scripts\\MoneyItem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C890BF23-2AE3-3540-0047-C763109D487F}|Assembly-CSharp.csproj|c:\\project-game\\fake-money-hunter-project\\assets\\scripts\\controllvl4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C890BF23-2AE3-3540-0047-C763109D487F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\controllvl4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C890BF23-2AE3-3540-0047-C763109D487F}|Assembly-CSharp.csproj|c:\\project-game\\fake-money-hunter-project\\assets\\scripts\\moneygamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{C890BF23-2AE3-3540-0047-C763109D487F}|Assembly-CSharp.csproj|c:\\project-game\\fake-money-hunter-project\\assets\\scripts\\moneyitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C890BF23-2AE3-3540-0047-C763109D487F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\moneyitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C890BF23-2AE3-3540-0047-C763109D487F}|Assembly-CSharp.csproj|C:\\Project-Game\\Fake-Money-Hunter-Project\\assets\\scripts\\moneygamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C890BF23-2AE3-3540-0047-C763109D487F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\moneygamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -26,11 +30,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "MoneyItem.cs",
               "DocumentMoniker": "C:\\Project-Game\\Fake-Money-Hunter-Project\\Assets\\Scripts\\MoneyItem.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\MoneyItem.cs",
@@ -60,7 +64,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
+              "Title": "ControlLVL4.cs",
+              "DocumentMoniker": "C:\\Project-Game\\Fake-Money-Hunter-Project\\Assets\\Scripts\\ControlLVL4.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ControlLVL4.cs",
+              "ToolTip": "C:\\Project-Game\\Fake-Money-Hunter-Project\\Assets\\Scripts\\ControlLVL4.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ControlLVL4.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-03T13:46:15.668Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "MoneyGameManager.cs",
               "DocumentMoniker": "C:\\Project-Game\\Fake-Money-Hunter-Project\\Assets\\Scripts\\MoneyGameManager.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\MoneyGameManager.cs",
@@ -68,12 +85,11 @@
               "RelativeToolTip": "Assets\\Scripts\\MoneyGameManager.cs",
               "ViewState": "AgIAACYAAAAAAAAAAAAAwDMAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-03T01:43:08.079Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-06-03T01:43:08.079Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "VolumeSettings.cs",
               "DocumentMoniker": "C:\\Project-Game\\Fake-Money-Hunter-Project\\Assets\\Scripts\\VolumeSettings.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\VolumeSettings.cs",
@@ -85,7 +101,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "MainMenu.cs",
               "DocumentMoniker": "C:\\Project-Game\\Fake-Money-Hunter-Project\\Assets\\Scripts\\MainMenu.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\MainMenu.cs",
