@@ -3,19 +3,9 @@
 --- !u!78 &1
 TagManager:
   serializedVersion: 3
-<<<<<<< Updated upstream
   tags:
-  - RealMoney
-  - Uang
-  - Brankas
-  - TempatUangPalsu
-  - DropBrankas
-  - DropPalsu
-  - UangAsli
-  - UangPalsu
-=======
-  tags: []
->>>>>>> Stashed changes
+  - Berangkas
+  - KotakPalsu
   layers:
   - Default
   - TransparentFX
