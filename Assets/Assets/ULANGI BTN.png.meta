@@ -1,5 +1,9 @@
 fileFormatVersion: 2
+<<<<<<< HEAD
 guid: ae87e297cbb09de4880a507a16d38f0d
+=======
+guid: 6321ce0caf86b4246ab963cdf5cdec71
+>>>>>>> origin/scene/level4
 TextureImporter:
   internalIDToNameTable:
   - first:
