@@ -5,9 +5,19 @@ TagManager:
   serializedVersion: 3
   tags:
   - RealMoney
+<<<<<<< HEAD
   - Brankas
   - KotakMerah
   - FakeMoney
+=======
+  - Uang
+  - Brankas
+  - TempatUangPalsu
+  - DropBrankas
+  - DropPalsu
+  - UangAsli
+  - UangPalsu
+>>>>>>> scene/level2
   layers:
   - Default
   - TransparentFX
