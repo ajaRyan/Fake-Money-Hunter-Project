@@ -3,14 +3,20 @@
   "WorkspaceRootPath": "C:\\Project-Game\\Fake-Money-Hunter-Project\\",
   "Documents": [
     {
+<<<<<<< HEAD
       "AbsoluteMoniker": "D:0:0:{C890BF23-2AE3-3540-0047-C763109D487F}|Assembly-CSharp.csproj|C:\\Project-Game\\Fake-Money-Hunter-Project\\assets\\scripts\\spawnitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C890BF23-2AE3-3540-0047-C763109D487F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\spawnitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+=======
+      "AbsoluteMoniker": "D:0:0:{C890BF23-2AE3-3540-0047-C763109D487F}|Assembly-CSharp.csproj|c:\\project-game\\fake-money-hunter-project\\assets\\scripts\\music.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C890BF23-2AE3-3540-0047-C763109D487F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\music.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+>>>>>>> scene/Menu
     },
     {
       "AbsoluteMoniker": "D:0:0:{C890BF23-2AE3-3540-0047-C763109D487F}|Assembly-CSharp.csproj|C:\\Project-Game\\Fake-Money-Hunter-Project\\assets\\scripts\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C890BF23-2AE3-3540-0047-C763109D487F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+<<<<<<< HEAD
       "AbsoluteMoniker": "D:0:0:{C890BF23-2AE3-3540-0047-C763109D487F}|Assembly-CSharp.csproj|C:\\Project-Game\\Fake-Money-Hunter-Project\\assets\\scripts\\dragmagnifier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C890BF23-2AE3-3540-0047-C763109D487F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\dragmagnifier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -31,6 +37,8 @@
       "RelativeMoniker": "D:0:0:{C890BF23-2AE3-3540-0047-C763109D487F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\gamemanagerlvl2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+=======
+>>>>>>> scene/Menu
       "AbsoluteMoniker": "D:0:0:{C890BF23-2AE3-3540-0047-C763109D487F}|Assembly-CSharp.csproj|C:\\Project-Game\\Fake-Money-Hunter-Project\\assets\\scripts\\volumesettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C890BF23-2AE3-3540-0047-C763109D487F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\volumesettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
@@ -128,6 +136,7 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+<<<<<<< HEAD
               "Title": "SpawnItem.cs",
               "DocumentMoniker": "C:\\Project-Game\\Fake-Money-Hunter-Project\\Assets\\Scripts\\SpawnItem.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\SpawnItem.cs",
@@ -136,11 +145,25 @@
               "ViewState": "AgIAAE0AAAAAAAAAAAAowHAAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-05-26T16:02:48.723Z",
+=======
+              "Title": "Music.cs",
+              "DocumentMoniker": "C:\\Project-Game\\Fake-Money-Hunter-Project\\Assets\\Scripts\\Music.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Music.cs",
+              "ToolTip": "C:\\Project-Game\\Fake-Money-Hunter-Project\\Assets\\Scripts\\Music.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Music.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAAUAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-24T01:40:33.191Z",
+>>>>>>> scene/Menu
               "EditorCaption": ""
             },
             {
               "$type": "Document",
+<<<<<<< HEAD
               "DocumentIndex": 7,
+=======
+              "DocumentIndex": 2,
+>>>>>>> scene/Menu
               "Title": "VolumeSettings.cs",
               "DocumentMoniker": "C:\\Project-Game\\Fake-Money-Hunter-Project\\Assets\\Scripts\\VolumeSettings.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\VolumeSettings.cs",
