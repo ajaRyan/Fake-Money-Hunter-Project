@@ -558,7 +558,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 1
-  m_Sprite: {fileID: 389128584015548716, guid: e425136ddeb8f194bbb1cdd37960c17d, type: 3}
+  m_Sprite: {fileID: -8206751155972820546, guid: c414436917bec6e4a979345803d775e1, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -803,7 +803,7 @@ Transform:
   m_GameObject: {fileID: 308463295}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 5.27, y: -0.79, z: 0}
+  m_LocalPosition: {x: 5.65, y: -1.14, z: 0}
   m_LocalScale: {x: 0.0818712, y: 0.07268391, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -931,7 +931,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 2
-  m_Sprite: {fileID: 1057955697267895320, guid: 3296b3e21610b02429a60886cf75025e, type: 3}
+  m_Sprite: {fileID: 6264818645237827104, guid: 72f23eb3f6edac245ae9b30431fe5a43, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -1528,7 +1528,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Texture: {fileID: 2800000, guid: 67191446b58174a4f8556ec1ae209471, type: 3}
+  m_Texture: {fileID: 2800000, guid: 0cc92ccafdb19944298cf181a0768192, type: 3}
   m_UVRect:
     serializedVersion: 2
     x: 0
@@ -1917,7 +1917,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 1116424231427551729, guid: ae87e297cbb09de4880a507a16d38f0d, type: 3}
+  m_Sprite: {fileID: -2993598050295425501, guid: e2eaf23b04c492646a54fab6db885bd4, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -2458,7 +2458,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Texture: {fileID: 2800000, guid: 67191446b58174a4f8556ec1ae209471, type: 3}
+  m_Texture: {fileID: 2800000, guid: 0cc92ccafdb19944298cf181a0768192, type: 3}
   m_UVRect:
     serializedVersion: 2
     x: 0
@@ -2792,7 +2792,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Texture: {fileID: 2800000, guid: 2728b3024435f3647a23a9118f0bbf0c, type: 3}
+  m_Texture: {fileID: 2800000, guid: ff91d8feedef28248aba70259a72a483, type: 3}
   m_UVRect:
     serializedVersion: 2
     x: 0
@@ -2864,7 +2864,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Texture: {fileID: 2800000, guid: 67191446b58174a4f8556ec1ae209471, type: 3}
+  m_Texture: {fileID: 2800000, guid: 0cc92ccafdb19944298cf181a0768192, type: 3}
   m_UVRect:
     serializedVersion: 2
     x: 0
@@ -2936,7 +2936,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Texture: {fileID: 2800000, guid: 604fc60fb7fec6b4497b1ef0d6d67dfe, type: 3}
+  m_Texture: {fileID: 2800000, guid: 35be679d1bdc51c42aa52c4242cb4e6f, type: 3}
   m_UVRect:
     serializedVersion: 2
     x: 0
@@ -3199,7 +3199,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -5925960982402481246, guid: 9c3a097990acf2a4dbd3cbd2338f6140, type: 3}
+  m_Sprite: {fileID: -3652178322123876428, guid: 7b69d4468c1f8a8479066f30cc178b6e, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
