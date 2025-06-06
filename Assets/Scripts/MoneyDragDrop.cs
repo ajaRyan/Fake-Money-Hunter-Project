@@ -12,7 +12,7 @@ public class MoneyDragDrop : MonoBehaviour, IBeginDragHandler, IDragHandler, IEn
 
     private bool isDragging = false;
     private Vector3 offset;
-    private MoneyItem floatingEffect;
+    private MoneyItemLV3 floatingEffect;
 
 
 
@@ -20,7 +20,7 @@ public class MoneyDragDrop : MonoBehaviour, IBeginDragHandler, IDragHandler, IEn
     {
         canvas = FindFirstObjectByType<Canvas>();
 
-        floatingEffect = GetComponent<MoneyItem>(); //untuk sinyal ke script uang agar bisa float animation
+        floatingEffect = GetComponent<MoneyItemLV3>(); //untuk sinyal ke script uang agar bisa float animation
     }
 
     public void OnBeginDrag(PointerEventData eventData)
@@ -51,7 +51,7 @@ public class MoneyDragDrop : MonoBehaviour, IBeginDragHandler, IDragHandler, IEn
         }
 
         Collider2D hit = Physics2D.OverlapCircle(transform.position, 0.1f);
-        MoneyItem money = GetComponent<MoneyItem>();
+        MoneyItemLV3 money = GetComponent<MoneyItemLV3>();
         if (hit != null)
         {
             Debug.Log("Hit object: " + hit.name + " with tag: " + hit.tag);

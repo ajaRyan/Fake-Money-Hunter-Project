@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class MoneyItem : MonoBehaviour
+public class MoneyItemLV3 : MonoBehaviour
 {
     [HideInInspector] public string moneyTag; // RealMoney atau FakeMoney
     private GameObject purpleSpot;

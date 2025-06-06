@@ -12,7 +12,7 @@ public class UVScanner : MonoBehaviour
 
     private void OnTriggerStay2D(Collider2D other)
     {
-        MoneyItem money = other.GetComponent<MoneyItem>();
+        MoneyItemLV3 money = other.GetComponent<MoneyItemLV3>();
         if (money != null)
         {
             money.SetScanned(true); // Beri sinyal ke uang bahwa sedang discan

@@ -92,7 +92,7 @@ public class GameManager : MonoBehaviour
 
             money.transform.localPosition = new Vector3(x, y, 0);
 
-            MoneyItem item = money.GetComponent<MoneyItem>();
+            MoneyItemLV3 item = money.GetComponent<MoneyItemLV3>();
             item.moneyTag = fakeIndexes.Contains(i) ? "FakeMoney" : "RealMoney";
         }
     }
