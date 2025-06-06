@@ -1,4 +1,5 @@
 using UnityEngine;
+<<<<<<< HEAD
 
 public class MoneyItem : MonoBehaviour
 {
@@ -26,10 +27,32 @@ public class MoneyItem : MonoBehaviour
         }
 
         starPos = transform.position;
+=======
+using UnityEngine.InputSystem; // Tambahkan ini
+
+public class MoneyItem : MonoBehaviour
+{
+    private MoneyGameManager gameManager;
+    private bool isAsli;
+
+    public void OnUangClicked(bool isAsli, GameObject Uang)
+    {
+        Debug.Log("Klik terdektesi! uang asli" + isAsli);
+    }
+
+    public void Setup(MoneyGameManager manager, bool asli)
+    {
+        gameManager = manager;
+        isAsli = asli;
+
+        if (gameObject.GetComponent<Collider2D>() == null)
+            gameObject.AddComponent<BoxCollider2D>();
+>>>>>>> scene/level4
     }
 
     void Update()
     {
+<<<<<<< HEAD
         if (moneyTag == "FakeMoney" && purpleSpot != null)
         {
             var sr = purpleSpot.GetComponent<SpriteRenderer>();
@@ -53,5 +76,17 @@ public class MoneyItem : MonoBehaviour
     public void SetScanned(bool scanned)
     {
         isBeingScanned = scanned;
+=======
+        if (Touchscreen.current != null && Touchscreen.current.primaryTouch.press.wasPressedThisFrame)
+        {
+            Vector2 touchPos = Camera.main.ScreenToWorldPoint(Touchscreen.current.primaryTouch.position.ReadValue());
+            RaycastHit2D hit = Physics2D.Raycast(touchPos, Vector2.zero);
+
+            if (hit.collider != null && hit.collider.gameObject == gameObject)
+            {
+                gameManager.OnUangClicked(isAsli, gameObject);
+            }
+        }
+>>>>>>> scene/level4
     }
 }

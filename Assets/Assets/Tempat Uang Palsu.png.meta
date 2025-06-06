@@ -1,5 +1,9 @@
 fileFormatVersion: 2
+<<<<<<< HEAD
 guid: 3296b3e21610b02429a60886cf75025e
+=======
+guid: 08483175c3ba99f4d8565d8a0ad492b0
+>>>>>>> scene/level4
 TextureImporter:
   internalIDToNameTable:
   - first:
@@ -160,8 +164,12 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
+<<<<<<< HEAD
     nameFileIdTable:
       Tempat Uang Palsu_0: 1057955697267895320
+=======
+    nameFileIdTable: {}
+>>>>>>> scene/level4
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

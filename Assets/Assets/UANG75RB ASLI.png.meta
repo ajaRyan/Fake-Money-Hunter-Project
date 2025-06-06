@@ -1,5 +1,9 @@
 fileFormatVersion: 2
+<<<<<<< HEAD
 guid: c5302a3c2a98f3d4d88a14306e70d8a8
+=======
+guid: 8a093d9a01d129f47a04b67004b6bddc
+>>>>>>> scene/level4
 TextureImporter:
   internalIDToNameTable:
   - first:
@@ -160,8 +164,12 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
+<<<<<<< HEAD
     nameFileIdTable:
       UANG75RB ASLI_0: 750844762266167756
+=======
+    nameFileIdTable: {}
+>>>>>>> scene/level4
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
