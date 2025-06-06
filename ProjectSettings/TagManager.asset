@@ -3,26 +3,7 @@
 --- !u!78 &1
 TagManager:
   serializedVersion: 3
-  tags:
-<<<<<<< HEAD
-  - RealMoney
-<<<<<<< HEAD
-  - Brankas
-  - KotakMerah
-  - FakeMoney
-=======
-  - Uang
-  - Brankas
-  - TempatUangPalsu
-  - DropBrankas
-  - DropPalsu
-  - UangAsli
-  - UangPalsu
->>>>>>> scene/level2
-=======
-  - Berangkas
-  - KotakPalsu
->>>>>>> PrologLevel
+  tags: []
   layers:
   - Default
   - TransparentFX
@@ -59,9 +40,6 @@ TagManager:
   m_SortingLayers:
   - name: Default
     uniqueID: 0
-    locked: 0
-  - name: bercak
-    uniqueID: 3029493229
     locked: 0
   m_RenderingLayers:
   - Default

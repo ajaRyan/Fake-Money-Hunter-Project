@@ -160,7 +160,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Gembok Stage_0: 4253262900371597941
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
