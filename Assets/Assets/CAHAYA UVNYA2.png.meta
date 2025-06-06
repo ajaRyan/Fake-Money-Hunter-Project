@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 4757768cb8bed1a418bb47ba28788d99
+guid: be37b976a90838444adb7c57e2bab179
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 8838656460865958525
-    second: FG_0
+      213: -3257663345484066962
+    second: CAHAYA UVNYA2_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -126,13 +126,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: FG_0
+      name: CAHAYA UVNYA2_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 1920
-        height: 1080
+        x: 13
+        y: 526
+        width: 1197
+        height: 1311
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -141,8 +141,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d7270a1d83739aa70800000000000000
-      internalID: 8838656460865958525
+      spriteID: e6f8c9672747ac2d0800000000000000
+      internalID: -3257663345484066962
       vertices: []
       indices: 
       edges: []
@@ -161,7 +161,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      FG_0: 8838656460865958525
+      CAHAYA UVNYA2_0: -3257663345484066962
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
