@@ -10,7 +10,6 @@ public class MoneyDragDrop : MonoBehaviour, IBeginDragHandler, IDragHandler, IEn
     public Sprite brankasZonk;
     public Sprite KotakZonk;
 
-    private bool isDragging = false;
     private Vector3 offset;
     private MoneyItem floatingEffect;
 
