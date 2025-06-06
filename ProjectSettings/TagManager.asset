@@ -6,6 +6,7 @@ TagManager:
 <<<<<<< Updated upstream
   tags:
   - RealMoney
+<<<<<<< HEAD
   - Uang
   - Brankas
   - TempatUangPalsu
@@ -16,6 +17,11 @@ TagManager:
 =======
   tags: []
 >>>>>>> Stashed changes
+=======
+  - Brankas
+  - KotakMerah
+  - FakeMoney
+>>>>>>> scene/Level1
   layers:
   - Default
   - TransparentFX
@@ -52,6 +58,9 @@ TagManager:
   m_SortingLayers:
   - name: Default
     uniqueID: 0
+    locked: 0
+  - name: bercak
+    uniqueID: 3029493229
     locked: 0
   m_RenderingLayers:
   - Default
