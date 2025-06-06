@@ -235,7 +235,11 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      ANDA GAGAL_0: 1070500400021803830
+      ANDA GAGAL_1: 2714806522687841170
+      ANDA GAGAL_2: 2680828712190775035
+      ANDA GAGAL_3: 1767678400446346003
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
