@@ -94,7 +94,7 @@
 using UnityEngine;
 using UnityEngine.InputSystem; // Tambahkan ini
 
-public class MoneyItem : MonoBehaviour
+public class MoneyItemLV3 : MonoBehaviour
 {
     private MoneyGameManager gameManager;
     private bool isAsli;
