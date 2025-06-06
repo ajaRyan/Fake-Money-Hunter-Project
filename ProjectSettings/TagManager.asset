@@ -3,25 +3,9 @@
 --- !u!78 &1
 TagManager:
   serializedVersion: 3
-<<<<<<< Updated upstream
   tags:
-  - RealMoney
-<<<<<<< HEAD
-  - Uang
-  - Brankas
-  - TempatUangPalsu
-  - DropBrankas
-  - DropPalsu
-  - UangAsli
-  - UangPalsu
-=======
-  tags: []
->>>>>>> Stashed changes
-=======
-  - Brankas
-  - KotakMerah
-  - FakeMoney
->>>>>>> scene/Level1
+  - Berangkas
+  - KotakPalsu
   layers:
   - Default
   - TransparentFX
@@ -58,9 +42,6 @@ TagManager:
   m_SortingLayers:
   - name: Default
     uniqueID: 0
-    locked: 0
-  - name: bercak
-    uniqueID: 3029493229
     locked: 0
   m_RenderingLayers:
   - Default
