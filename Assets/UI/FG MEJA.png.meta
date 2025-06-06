@@ -1,10 +1,19 @@
 fileFormatVersion: 2
+<<<<<<<< HEAD:Assets/UI/FG MEJA.png.meta
 guid: 79969f8d1febf8b4c94183e70941b934
 TextureImporter:
   internalIDToNameTable:
   - first:
       213: 972103466161122628
     second: FG MEJA_0
+========
+guid: e425136ddeb8f194bbb1cdd37960c17d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 389128584015548716
+    second: NEW FG MEJA_0
+>>>>>>>> scene/level2:Assets/UI/NEW FG MEJA.png.meta
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -126,7 +135,11 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
+<<<<<<<< HEAD:Assets/UI/FG MEJA.png.meta
       name: FG MEJA_0
+========
+      name: NEW FG MEJA_0
+>>>>>>>> scene/level2:Assets/UI/NEW FG MEJA.png.meta
       rect:
         serializedVersion: 2
         x: 0
@@ -141,8 +154,13 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
+<<<<<<<< HEAD:Assets/UI/FG MEJA.png.meta
       spriteID: 44da579b3fa9d7d00800000000000000
       internalID: 972103466161122628
+========
+      spriteID: c21923ea266766500800000000000000
+      internalID: 389128584015548716
+>>>>>>>> scene/level2:Assets/UI/NEW FG MEJA.png.meta
       vertices: []
       indices: 
       edges: []
@@ -160,8 +178,12 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
+<<<<<<<< HEAD:Assets/UI/FG MEJA.png.meta
     nameFileIdTable:
       FG MEJA_0: 972103466161122628
+========
+    nameFileIdTable: {}
+>>>>>>>> scene/level2:Assets/UI/NEW FG MEJA.png.meta
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
