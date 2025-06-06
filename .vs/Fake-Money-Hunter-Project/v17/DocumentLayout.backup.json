@@ -4,6 +4,7 @@
   "Documents": [
     {
 <<<<<<< HEAD
+<<<<<<< HEAD
       "AbsoluteMoniker": "D:0:0:{C890BF23-2AE3-3540-0047-C763109D487F}|Assembly-CSharp.csproj|c:\\project-game\\fake-money-hunter-project\\assets\\scripts\\draggableobjectlvl2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C890BF23-2AE3-3540-0047-C763109D487F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\draggableobjectlvl2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -44,12 +45,26 @@
     },
     {
       "AbsoluteMoniker": "D:0:0:{C890BF23-2AE3-3540-0047-C763109D487F}|Assembly-CSharp.csproj|c:\\project-game\\fake-money-hunter-project\\assets\\scripts\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+=======
+      "AbsoluteMoniker": "D:0:0:{C890BF23-2AE3-3540-0047-C763109D487F}|Assembly-CSharp.csproj|C:\\Project-Game\\Fake-Money-Hunter-Project\\Assets\\Scripts\\MoneyItem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C890BF23-2AE3-3540-0047-C763109D487F}|Assembly-CSharp.csproj|solutionrelative:Assets\\Scripts\\MoneyItem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C890BF23-2AE3-3540-0047-C763109D487F}|Assembly-CSharp.csproj|c:\\project-game\\fake-money-hunter-project\\assets\\scripts\\moneygamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C890BF23-2AE3-3540-0047-C763109D487F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\moneygamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C890BF23-2AE3-3540-0047-C763109D487F}|Assembly-CSharp.csproj|C:\\Project-Game\\Fake-Money-Hunter-Project\\assets\\scripts\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+>>>>>>> scene/level4
       "RelativeMoniker": "D:0:0:{C890BF23-2AE3-3540-0047-C763109D487F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C890BF23-2AE3-3540-0047-C763109D487F}|Assembly-CSharp.csproj|C:\\Project-Game\\Fake-Money-Hunter-Project\\assets\\scripts\\volumesettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C890BF23-2AE3-3540-0047-C763109D487F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\volumesettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+<<<<<<< HEAD
 >>>>>>> scene/Menu
+=======
+>>>>>>> scene/level4
     }
   ],
   "DocumentGroupContainers": [
@@ -59,8 +74,26 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
+<<<<<<< HEAD
           "SelectedChildIndex": 6,
+=======
+          "SelectedChildIndex": 0,
+>>>>>>> scene/level4
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MoneyItem.cs",
+              "DocumentMoniker": "C:\\Project-Game\\Fake-Money-Hunter-Project\\Assets\\Scripts\\MoneyItem.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MoneyItem.cs",
+              "ToolTip": "C:\\Project-Game\\Fake-Money-Hunter-Project\\Assets\\Scripts\\MoneyItem.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MoneyItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-03T01:46:38.929Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
@@ -79,6 +112,7 @@
             },
             {
               "$type": "Document",
+<<<<<<< HEAD
               "DocumentIndex": 2,
               "Title": "GameManagerLVL2.cs",
               "DocumentMoniker": "C:\\Project-Game\\Fake-Money-Hunter-Project\\Assets\\Scripts\\GameManagerLVL2.cs",
@@ -101,10 +135,22 @@
               "ViewState": "AgIAACAAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-06-01T07:18:10.214Z",
+=======
+              "DocumentIndex": 1,
+              "Title": "MoneyGameManager.cs",
+              "DocumentMoniker": "C:\\Project-Game\\Fake-Money-Hunter-Project\\Assets\\Scripts\\MoneyGameManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MoneyGameManager.cs",
+              "ToolTip": "C:\\Project-Game\\Fake-Money-Hunter-Project\\Assets\\Scripts\\MoneyGameManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MoneyGameManager.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAAwDMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-03T01:43:08.079Z",
+>>>>>>> scene/level4
               "EditorCaption": ""
             },
             {
               "$type": "Document",
+<<<<<<< HEAD
               "DocumentIndex": 0,
 <<<<<<< HEAD
               "Title": "DraggableObjectLVL2.cs",
@@ -182,6 +228,9 @@
 =======
               "DocumentIndex": 2,
 >>>>>>> scene/Menu
+=======
+              "DocumentIndex": 3,
+>>>>>>> scene/level4
               "Title": "VolumeSettings.cs",
               "DocumentMoniker": "C:\\Project-Game\\Fake-Money-Hunter-Project\\Assets\\Scripts\\VolumeSettings.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\VolumeSettings.cs",
@@ -193,7 +242,11 @@
             },
             {
               "$type": "Document",
+<<<<<<< HEAD
               "DocumentIndex": 4,
+=======
+              "DocumentIndex": 2,
+>>>>>>> scene/level4
               "Title": "MainMenu.cs",
               "DocumentMoniker": "C:\\Project-Game\\Fake-Money-Hunter-Project\\Assets\\Scripts\\MainMenu.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\MainMenu.cs",

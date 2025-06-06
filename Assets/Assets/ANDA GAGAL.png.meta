@@ -1,5 +1,9 @@
 fileFormatVersion: 2
+<<<<<<< HEAD
 guid: 604fc60fb7fec6b4497b1ef0d6d67dfe
+=======
+guid: c1e34057e631db649a59a01acb383394
+>>>>>>> scene/level4
 TextureImporter:
   internalIDToNameTable:
   - first:
@@ -235,7 +239,15 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
+<<<<<<< HEAD
     nameFileIdTable: {}
+=======
+    nameFileIdTable:
+      ANDA GAGAL_0: 1070500400021803830
+      ANDA GAGAL_1: 2714806522687841170
+      ANDA GAGAL_2: 2680828712190775035
+      ANDA GAGAL_3: 1767678400446346003
+>>>>>>> scene/level4
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

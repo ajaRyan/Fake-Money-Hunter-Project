@@ -1,5 +1,9 @@
 fileFormatVersion: 2
+<<<<<<< HEAD
 guid: 2728b3024435f3647a23a9118f0bbf0c
+=======
+guid: dc83a22da8e44184eaa0fdbd0cc509e6
+>>>>>>> scene/level4
 TextureImporter:
   internalIDToNameTable:
   - first:
@@ -260,7 +264,16 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
+<<<<<<< HEAD
     nameFileIdTable: {}
+=======
+    nameFileIdTable:
+      BERHASIL_0: 3757735954794323839
+      BERHASIL_1: 5885697927254588025
+      BERHASIL_2: 6248734773262071249
+      BERHASIL_3: 7063243464618909694
+      BERHASIL_4: 2706947023987641325
+>>>>>>> scene/level4
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
