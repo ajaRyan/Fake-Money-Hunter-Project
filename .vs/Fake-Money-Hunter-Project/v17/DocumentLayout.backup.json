@@ -4,6 +4,7 @@
   "Documents": [
     {
 <<<<<<< HEAD
+<<<<<<< HEAD
       "AbsoluteMoniker": "D:0:0:{C890BF23-2AE3-3540-0047-C763109D487F}|Assembly-CSharp.csproj|c:\\project-game\\fake-money-hunter-project\\assets\\scripts\\draggableobjectlvl2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C890BF23-2AE3-3540-0047-C763109D487F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\draggableobjectlvl2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -26,6 +27,10 @@
     {
       "AbsoluteMoniker": "D:0:0:{C890BF23-2AE3-3540-0047-C763109D487F}|Assembly-CSharp.csproj|C:\\Project-Game\\Fake-Money-Hunter-Project\\assets\\scripts\\volumesettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C890BF23-2AE3-3540-0047-C763109D487F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\volumesettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+=======
+      "AbsoluteMoniker": "D:0:0:{C890BF23-2AE3-3540-0047-C763109D487F}|Assembly-CSharp.csproj|c:\\project-game\\fake-money-hunter-project\\assets\\scripts\\music.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C890BF23-2AE3-3540-0047-C763109D487F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\music.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+>>>>>>> scene/Menu
     },
     {
       "AbsoluteMoniker": "D:0:0:{C890BF23-2AE3-3540-0047-C763109D487F}|Assembly-CSharp.csproj|C:\\Project-Game\\Fake-Money-Hunter-Project\\assets\\scripts\\spawnitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -49,6 +54,9 @@
     {
       "AbsoluteMoniker": "D:0:0:{C890BF23-2AE3-3540-0047-C763109D487F}|Assembly-CSharp.csproj|C:\\Project-Game\\Fake-Money-Hunter-Project\\assets\\scripts\\volumesettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C890BF23-2AE3-3540-0047-C763109D487F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\volumesettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+<<<<<<< HEAD
+>>>>>>> scene/Menu
+=======
 >>>>>>> scene/Menu
     }
   ],
@@ -107,6 +115,7 @@
               "$type": "Document",
               "DocumentIndex": 0,
 <<<<<<< HEAD
+<<<<<<< HEAD
               "Title": "DraggableObjectLVL2.cs",
               "DocumentMoniker": "C:\\Project-Game\\Fake-Money-Hunter-Project\\Assets\\Scripts\\DraggableObjectLVL2.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\DraggableObjectLVL2.cs",
@@ -116,6 +125,8 @@
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-06-01T07:17:17.685Z",
 =======
+=======
+>>>>>>> scene/Menu
               "Title": "Music.cs",
               "DocumentMoniker": "C:\\Project-Game\\Fake-Money-Hunter-Project\\Assets\\Scripts\\Music.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Music.cs",
@@ -124,11 +135,15 @@
               "ViewState": "AgIAAAIAAAAAAAAAAAAAAAUAAAAbAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-05-24T01:40:33.191Z",
+<<<<<<< HEAD
+>>>>>>> scene/Menu
+=======
 >>>>>>> scene/Menu
               "EditorCaption": ""
             },
             {
               "$type": "Document",
+<<<<<<< HEAD
 <<<<<<< HEAD
               "DocumentIndex": 8,
               "Title": "Lensa.cs",
@@ -179,6 +194,9 @@
             {
               "$type": "Document",
               "DocumentIndex": 5,
+=======
+              "DocumentIndex": 2,
+>>>>>>> scene/Menu
 =======
               "DocumentIndex": 2,
 >>>>>>> scene/Menu
