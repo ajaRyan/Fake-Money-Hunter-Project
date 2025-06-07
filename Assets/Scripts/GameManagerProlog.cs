@@ -1,52 +1,25 @@
+using TMPro;
 using UnityEngine;
 
 public class GameManagerProlog : MonoBehaviour
 {
-    [Header("Target Objects")]
-    public GameObject targetObject1;
-    public GameObject targetObject2;
+    public GameObject object1;
+    public GameObject object2;
+    public GameObject panelToShow;
+    public GameObject UangAsliText;
+    public GameObject UangPalsuText;
 
-    [Header("UI Panel")]
-    public GameObject victoryPanel;
-    public GameObject TextReal;
-    public GameObject TextFake;
+    private bool panelShown = false;
 
-    private bool object1Destroyed = false;
-    private bool object2Destroyed = false;
-
-    void Start()
+    void Update()
     {
-        // Ensure the victory panel is hidden at the start
-        if (victoryPanel != null)
+        if (!panelShown && object1 == null && object2 == null)
         {
-            victoryPanel.SetActive(false);
-        }
-    }
-
-
-    private void Update()
-    {
-        // Check if both objects are destroyed
-        if (!object1Destroyed && targetObject1 == null)
-        {
-            object1Destroyed = true;
-            CheckVictoryCondition();
-        }
-
-        if (!object2Destroyed && targetObject2 == null)
-        {
-            object2Destroyed = true;
-            CheckVictoryCondition();
-        }
-    }
-
-    private void CheckVictoryCondition()
-    {
-        if (object1Destroyed && object2Destroyed)
-        {
-            victoryPanel.SetActive(true);
-            TextReal.SetActive(false);
-            TextFake.SetActive(false);
+            UangAsliText.SetActive(false);
+            UangPalsuText.SetActive(false);
+            panelToShow.SetActive(true);
+            panelShown = true;
+           
         }
     }
 }

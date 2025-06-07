@@ -5,33 +5,26 @@ using UnityEngine.SceneManagement;
 
 public class LevelLoader : MonoBehaviour
 {
+    public Animator transition; // Animator transisi
+    public float transitionTime = 1f; // Durasi transisi
+    public int sceneToLoad = -1; // Index scene yang ingin di-load (-1 = scene berikutnya)
 
-    public Animator transition; // Reference to the Animator for transitions
-    public float transitionTime = 1f; // Duration of the transition animation
-
-    // Update is called once per frame
-    void Update()
-    {
-        if(Input.GetMouseButtonDown(0))
-        {
-            LoadNextLevel();
-        }
-    }
-    
+    // Method ini dipanggil saat tombol ditekan (atur di OnClick)
     public void LoadNextLevel()
     {
-        StartCoroutine(LoadLevel(SceneManager.GetActiveScene().buildIndex + 1));
-     }
+        int targetScene = (sceneToLoad == -1) ? SceneManager.GetActiveScene().buildIndex + 1 : sceneToLoad;
+        StartCoroutine(LoadLevel(targetScene));
+    }
 
-    IEnumerator LoadLevel(int LevelIndex)
+    IEnumerator LoadLevel(int levelIndex)
     {
-        //Start Animation
+        // Mulai animasi transisi
         transition.SetTrigger("Start");
 
-        //Wait for the animation to finish
-        yield return new WaitForSeconds(transitionTime); // Adjust the wait time as needed
+        // Tunggu sampai animasi selesai
+        yield return new WaitForSeconds(transitionTime);
 
-        // Load the level
-        SceneManager.LoadScene(LevelIndex);
+        // Load scene yang dituju
+        SceneManager.LoadScene(levelIndex);
     }
 }

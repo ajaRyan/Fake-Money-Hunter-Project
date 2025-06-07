@@ -260,7 +260,12 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      BERHASIL1_0: 5447323614108983014
+      BERHASIL1_1: 5627297717531830630
+      BERHASIL1_2: 4173922605296441955
+      BERHASIL1_3: -6105462012117976314
+      BERHASIL1_4: -7836877935927231048
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
