@@ -41,16 +41,7 @@ public class GameManager : MonoBehaviour
         if (spawnParent.childCount == 0)
         {
             EndGame();
-            if (correctFake < totalFake)
-            {
-                // Jika ada uang palsu yang tidak ditemukan
-                resultPanel.GetComponentInChildren<TMP_Text>().text = "Waktu habis! Kamu gagal menemukan semua uang palsu.";
-            }
-            else
-            {
-                // Jika semua uang palsu ditemukan
-                resultPanel.GetComponentInChildren<TMP_Text>().text = "Selamat! Kamu berhasil menemukan semua uang palsu.";
-            }
+           
         }
     }
 

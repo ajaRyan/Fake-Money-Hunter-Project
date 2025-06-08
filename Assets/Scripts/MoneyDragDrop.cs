@@ -50,7 +50,7 @@ public class MoneyDragDrop : MonoBehaviour, IBeginDragHandler, IDragHandler, IEn
             floatingEffect.isDragging = false; // Sinyal ke MoneyItem bahwa tidak lagi di-drag
         }
 
-        Collider2D hit = Physics2D.OverlapCircle(transform.position, 0.1f);
+        Collider2D hit = Physics2D.OverlapCircle(transform.position, 0.5f);
         MoneyItemLV3 money = GetComponent<MoneyItemLV3>();
         if (hit != null)
         {

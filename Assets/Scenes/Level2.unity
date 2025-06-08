@@ -3388,7 +3388,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4a1aec07a743ab94187503ff573ef975, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  transition: {fileID: 0}
+  transition: {fileID: 576250662}
   transitionTime: 1
   sceneToLoad: 3
 --- !u!4 &1929028290
