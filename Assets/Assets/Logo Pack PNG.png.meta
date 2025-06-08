@@ -1,0 +1,1743 @@
+fileFormatVersion: 2
+guid: 17d60a8ba9466754f91ab017ca16917e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7781144437208902482
+    second: Logo Pack PNG_0
+  - first:
+      213: -2221961484003364737
+    second: Logo Pack PNG_1
+  - first:
+      213: 3895716504258313949
+    second: Logo Pack PNG_2
+  - first:
+      213: 9208767635408322431
+    second: Logo Pack PNG_3
+  - first:
+      213: 7280809148726899251
+    second: Logo Pack PNG_4
+  - first:
+      213: 7597256463727600940
+    second: Logo Pack PNG_5
+  - first:
+      213: 2337745383486890896
+    second: Logo Pack PNG_6
+  - first:
+      213: -971481117484858974
+    second: Logo Pack PNG_7
+  - first:
+      213: 3399198841060210168
+    second: Logo Pack PNG_8
+  - first:
+      213: -7800183517625322350
+    second: Logo Pack PNG_9
+  - first:
+      213: -4985616222144692284
+    second: Logo Pack PNG_10
+  - first:
+      213: 4308883439852592236
+    second: Logo Pack PNG_11
+  - first:
+      213: 1940217615596279903
+    second: Logo Pack PNG_12
+  - first:
+      213: 1369597731814293573
+    second: Logo Pack PNG_13
+  - first:
+      213: 2320934910997946460
+    second: Logo Pack PNG_14
+  - first:
+      213: 4140579188789638494
+    second: Logo Pack PNG_15
+  - first:
+      213: -8845368737337996501
+    second: Logo Pack PNG_16
+  - first:
+      213: 5184656935948900691
+    second: Logo Pack PNG_17
+  - first:
+      213: 230566058559484499
+    second: Logo Pack PNG_18
+  - first:
+      213: -5017839474709752265
+    second: Logo Pack PNG_19
+  - first:
+      213: 2305828935649244982
+    second: Logo Pack PNG_20
+  - first:
+      213: -3293935355034103998
+    second: Logo Pack PNG_21
+  - first:
+      213: 7524698204505456224
+    second: Logo Pack PNG_22
+  - first:
+      213: -4222348755933746625
+    second: Logo Pack PNG_23
+  - first:
+      213: 9140311686445246341
+    second: Logo Pack PNG_24
+  - first:
+      213: -3021855864980206153
+    second: Logo Pack PNG_25
+  - first:
+      213: -2578301875587473785
+    second: Logo Pack PNG_26
+  - first:
+      213: 1159100830326785864
+    second: Logo Pack PNG_27
+  - first:
+      213: -3743775864630822658
+    second: Logo Pack PNG_28
+  - first:
+      213: 4464205895369117752
+    second: Logo Pack PNG_29
+  - first:
+      213: -6966894672098863825
+    second: Logo Pack PNG_30
+  - first:
+      213: -164227157627406901
+    second: Logo Pack PNG_31
+  - first:
+      213: 9129401689440109470
+    second: Logo Pack PNG_32
+  - first:
+      213: -7416667847664234140
+    second: Logo Pack PNG_33
+  - first:
+      213: -8072165947764562822
+    second: Logo Pack PNG_34
+  - first:
+      213: 1916038167606894737
+    second: Logo Pack PNG_35
+  - first:
+      213: -8544419543367316918
+    second: Logo Pack PNG_36
+  - first:
+      213: 3890715097201943527
+    second: Logo Pack PNG_37
+  - first:
+      213: -9114193379104065494
+    second: Logo Pack PNG_38
+  - first:
+      213: 3293013585259277745
+    second: Logo Pack PNG_39
+  - first:
+      213: -9078049422111764995
+    second: Logo Pack PNG_40
+  - first:
+      213: 7957505763757693441
+    second: Logo Pack PNG_41
+  - first:
+      213: 3207130273620912575
+    second: Logo Pack PNG_42
+  - first:
+      213: 4499916623656862591
+    second: Logo Pack PNG_43
+  - first:
+      213: -4602216593746683891
+    second: Logo Pack PNG_44
+  - first:
+      213: 2597342608461464535
+    second: Logo Pack PNG_45
+  - first:
+      213: 2101719528194947481
+    second: Logo Pack PNG_46
+  - first:
+      213: -2084943221536792338
+    second: Logo Pack PNG_47
+  - first:
+      213: -5673660281864128392
+    second: Logo Pack PNG_48
+  - first:
+      213: -8893248441917732445
+    second: Logo Pack PNG_49
+  - first:
+      213: 4634696995764995182
+    second: Logo Pack PNG_50
+  - first:
+      213: -6586376837370515520
+    second: Logo Pack PNG_51
+  - first:
+      213: 7540828351420840742
+    second: Logo Pack PNG_52
+  - first:
+      213: -544910180184239930
+    second: Logo Pack PNG_53
+  - first:
+      213: 7160758103094158664
+    second: Logo Pack PNG_54
+  - first:
+      213: 1465624742011864777
+    second: Logo Pack PNG_55
+  - first:
+      213: 3373753701192987379
+    second: Logo Pack PNG_56
+  - first:
+      213: 52203568159733432
+    second: Logo Pack PNG_57
+  - first:
+      213: -6596925595860365343
+    second: Logo Pack PNG_58
+  - first:
+      213: 1052528343201433329
+    second: Logo Pack PNG_59
+  - first:
+      213: 3617652197969090929
+    second: Logo Pack PNG_60
+  - first:
+      213: 2767351877720992660
+    second: Logo Pack PNG_61
+  - first:
+      213: 7083389207176799740
+    second: Logo Pack PNG_62
+  - first:
+      213: -6496093097551999536
+    second: Logo Pack PNG_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Logo Pack PNG_0
+      rect:
+        serializedVersion: 2
+        x: 1635
+        y: 168
+        width: 89
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea418225c52d30490800000000000000
+      internalID: -7781144437208902482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_1
+      rect:
+        serializedVersion: 2
+        x: 1735
+        y: 184
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7031618dc10a21e0800000000000000
+      internalID: -2221961484003364737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_2
+      rect:
+        serializedVersion: 2
+        x: 1759
+        y: 172
+        width: 24
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dde71fd258d501630800000000000000
+      internalID: 3895716504258313949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_3
+      rect:
+        serializedVersion: 2
+        x: 1782
+        y: 165
+        width: 61
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7f70afcf5d1ccf70800000000000000
+      internalID: 9208767635408322431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_4
+      rect:
+        serializedVersion: 2
+        x: 1839
+        y: 166
+        width: 25
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 332f74b6851aa0560800000000000000
+      internalID: 7280809148726899251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_5
+      rect:
+        serializedVersion: 2
+        x: 1862
+        y: 176
+        width: 28
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2526047080ee6960800000000000000
+      internalID: 7597256463727600940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_6
+      rect:
+        serializedVersion: 2
+        x: 1900
+        y: 189
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 093ab065a07517020800000000000000
+      internalID: 2337745383486890896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_7
+      rect:
+        serializedVersion: 2
+        x: 1925
+        y: 179
+        width: 118
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a1c05e121b9482f0800000000000000
+      internalID: -971481117484858974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_8
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 124
+        width: 11
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f5305216516c2f20800000000000000
+      internalID: 3399198841060210168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_9
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 124
+        width: 46
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 294f519fa6e20c390800000000000000
+      internalID: -7800183517625322350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_10
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 124
+        width: 40
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cff3acf5788fcab0800000000000000
+      internalID: -4985616222144692284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_11
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 124
+        width: 11
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6c1afab8aa3ccb30800000000000000
+      internalID: 4308883439852592236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_12
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 124
+        width: 47
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f58529444a90dea10800000000000000
+      internalID: 1940217615596279903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_13
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 124
+        width: 11
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 540c8f171e9c10310800000000000000
+      internalID: 1369597731814293573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_14
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 124
+        width: 46
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c50e5d4310e953020800000000000000
+      internalID: 2320934910997946460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_15
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 124
+        width: 40
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e557e20a5da467930800000000000000
+      internalID: 4140579188789638494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_16
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 36
+        width: 150
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2b8f978fffee3580800000000000000
+      internalID: -8845368737337996501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_17
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 100
+        width: 40
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 359df75830a93f740800000000000000
+      internalID: 5184656935948900691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_18
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 99
+        width: 113
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35233b1db92233300800000000000000
+      internalID: 230566058559484499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_19
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 100
+        width: 52
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7361ef9559d0d5ab0800000000000000
+      internalID: -5017839474709752265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_20
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 100
+        width: 23
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 637b03e3333ffff10800000000000000
+      internalID: 2305828935649244982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_21
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 99
+        width: 60
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24f87122f379942d0800000000000000
+      internalID: -3293935355034103998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_22
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 100
+        width: 55
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06e319146291d6860800000000000000
+      internalID: 7524698204505456224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_23
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 99
+        width: 63
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3aa1cc6d243765c0800000000000000
+      internalID: -4222348755933746625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_24
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 99
+        width: 60
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 587abe62d09e8de70800000000000000
+      internalID: 9140311686445246341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_25
+      rect:
+        serializedVersion: 2
+        x: 1294
+        y: 100
+        width: 39
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bd8c6de9163016d0800000000000000
+      internalID: -3021855864980206153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_26
+      rect:
+        serializedVersion: 2
+        x: 1337
+        y: 99
+        width: 34
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78e92e5ca18083cd0800000000000000
+      internalID: -2578301875587473785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_27
+      rect:
+        serializedVersion: 2
+        x: 1373
+        y: 100
+        width: 77
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8470d726014f51010800000000000000
+      internalID: 1159100830326785864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_28
+      rect:
+        serializedVersion: 2
+        x: 1586
+        y: 28
+        width: 111
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef8bffdbfaf6b0cc0800000000000000
+      internalID: -3743775864630822658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_29
+      rect:
+        serializedVersion: 2
+        x: 1685
+        y: 62
+        width: 84
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8305ea50c9b04fd30800000000000000
+      internalID: 4464205895369117752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_30
+      rect:
+        serializedVersion: 2
+        x: 1777
+        y: 41
+        width: 86
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f255cf9353e905f90800000000000000
+      internalID: -6966894672098863825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_31
+      rect:
+        serializedVersion: 2
+        x: 1871
+        y: 121
+        width: 33
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc5752f254c88bdf0800000000000000
+      internalID: -164227157627406901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_32
+      rect:
+        serializedVersion: 2
+        x: 1905
+        y: 65
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e93cde6877622be70800000000000000
+      internalID: 9129401689440109470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_33
+      rect:
+        serializedVersion: 2
+        x: 2004
+        y: 50
+        width: 79
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46199e243e3b21990800000000000000
+      internalID: -7416667847664234140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_34
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 54
+        width: 277
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a742d73b6d7e9ff80800000000000000
+      internalID: -8072165947764562822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_35
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 56
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 190ac44df82279a10800000000000000
+      internalID: 1916038167606894737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_36
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 56
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4a8fa112bf1c6980800000000000000
+      internalID: -8544419543367316918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_37
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 56
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e3a8fa54c89ef530800000000000000
+      internalID: 3890715097201943527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_38
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 56
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a28f8482961e38180800000000000000
+      internalID: -9114193379104065494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_39
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 56
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bd2aed986223bd20800000000000000
+      internalID: 3293013585259277745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_40
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 56
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfd869de52a440280800000000000000
+      internalID: -9078049422111764995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_41
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 56
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10a96ead45dbe6e60800000000000000
+      internalID: 7957505763757693441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_42
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 56
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb96393edf3028c20800000000000000
+      internalID: 3207130273620912575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_43
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 56
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7341ffd35ae27e30800000000000000
+      internalID: 4499916623656862591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_44
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 56
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d08125e3464a120c0800000000000000
+      internalID: -4602216593746683891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_45
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 56
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d30551575d9b0420800000000000000
+      internalID: 2597342608461464535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_46
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 56
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 999bf8786ceca2d10800000000000000
+      internalID: 2101719528194947481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_47
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 56
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee0e07fbf2bc013e0800000000000000
+      internalID: -2084943221536792338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_48
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 56
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 878fe33b80c1341b0800000000000000
+      internalID: -5673660281864128392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_49
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 56
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a9823819a5d49480800000000000000
+      internalID: -8893248441917732445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_50
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 56
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e64842aac50c15040800000000000000
+      internalID: 4634696995764995182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_51
+      rect:
+        serializedVersion: 2
+        x: 1187
+        y: 56
+        width: 16
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cf6bab992d7894a0800000000000000
+      internalID: -6586376837370515520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_52
+      rect:
+        serializedVersion: 2
+        x: 1205
+        y: 56
+        width: 8
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62b32aebe6766a860800000000000000
+      internalID: 7540828351420840742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_53
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 56
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c0df9304171078f0800000000000000
+      internalID: -544910180184239930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_54
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 56
+        width: 7
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8456d613e8f106360800000000000000
+      internalID: 7160758103094158664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_55
+      rect:
+        serializedVersion: 2
+        x: 1266
+        y: 56
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c604a900f1f65410800000000000000
+      internalID: 1465624742011864777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_56
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 56
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f27447cd1bf1de20800000000000000
+      internalID: 3373753701192987379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_57
+      rect:
+        serializedVersion: 2
+        x: 1317
+        y: 56
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b63b206ed679b000800000000000000
+      internalID: 52203568159733432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_58
+      rect:
+        serializedVersion: 2
+        x: 1345
+        y: 56
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ef8f016f130374a0800000000000000
+      internalID: -6596925595860365343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_59
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 56
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f64d8c93f45b9e00800000000000000
+      internalID: 1052528343201433329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_60
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 56
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 179dbd4c18b743230800000000000000
+      internalID: 3617652197969090929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_61
+      rect:
+        serializedVersion: 2
+        x: 1414
+        y: 56
+        width: 8
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49be118eedb976620800000000000000
+      internalID: 2767351877720992660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_62
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 56
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf5eb9b54f04d4260800000000000000
+      internalID: 7083389207176799740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Pack PNG_63
+      rect:
+        serializedVersion: 2
+        x: 1863
+        y: 38
+        width: 36
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ddcb8cdebd39d5a0800000000000000
+      internalID: -6496093097551999536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
