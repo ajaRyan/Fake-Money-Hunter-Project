@@ -1074,7 +1074,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   transition: {fileID: 964571539}
   transitionTime: 1
-  sceneToLoad: 2
+  sceneToLoad: 6
 --- !u!4 &700747021
 Transform:
   m_ObjectHideFlags: 0
@@ -1666,7 +1666,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
+  m_Sprite: {fileID: -6912137712823594880, guid: 1f9d6110ca6f4be4ab92b74884da834e, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
