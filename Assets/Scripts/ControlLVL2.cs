@@ -22,6 +22,6 @@ public class ControlLVL2 : MonoBehaviour
 
     public void back()
     {
-        SceneManager.LoadScene("Main-Menu");
+        SceneManager.LoadScene("SelectLevel");
     }
 }
